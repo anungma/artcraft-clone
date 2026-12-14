@@ -1,6 +1,6 @@
 <!-- BEGIN:nextjs-agent-rules -->
 
-# This is NOT the Next.js you know
+## This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
 
@@ -21,11 +21,28 @@ A reusable template for reverse-engineering any website into a clean, modern Nex
 - **Deployment:** Vercel
 
 ## Commands
-- `npm run dev` — Start dev server
+- `npm run dev` — Start dev server (mandatory default port: `3303` → `http://localhost:3303`)
 - `npm run build` — Production build
+- `npm run start` — Start production server (default port: `3303`)
 - `npm run lint` — ESLint check
 - `npm run typecheck` — TypeScript check
-- `npm run check` — Run lint + typecheck + build
+- `npm run check` — Run lint + typecheck + build (mandatory before concluding any code change)
+
+## Strict Engineering & Documentation Governance (Mandatory)
+Every change in this repository MUST adhere to world-class software house documentation standards. **No task, feature, bugfix, refactor, or release is considered complete until all affected living documents are updated in the same commit/turn:**
+
+1. **Developer Notes & Architecture Decisions (`docs/ENGINEERING_NOTES.md`) — MANDATORY:**
+   - Update whenever architecture, routes, shared components, data schemas, dependencies, build/runtime config, or rendering invariants change.
+   - Record explicit Architecture Decision Records (ADRs), component/route ownership, browser/WebGL/scroll caveats, and performance notes.
+2. **Bug & Incident Registry (`docs/BUGS.md`) — MANDATORY:**
+   - Log every discovered or user-reported bug, visual defect, lint/type/build failure, or runtime edge case with a sequential ID (`BUG-YYYY-NNN`), Severity (`P0`–`P3`), Status (`OPEN` | `IN_PROGRESS` | `RESOLVED` | `WONTFIX`), Reproduction Steps, Root Cause, Affected Files, Fix Details, and Verification Evidence.
+   - Never delete resolved bugs from history; update their status to `RESOLVED` with exact root cause and verification commands run.
+3. **Release Notes & Changelog (`CHANGELOG.md` & `docs/RELEASE_NOTES.md`) — MANDATORY:**
+   - Maintain `CHANGELOG.md` strictly per [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning (`[Unreleased]` for ongoing changes; dated version sections on release).
+   - Maintain user-facing & engineering release summaries, upgrade/runtime notes, and known gaps in `docs/RELEASE_NOTES.md`.
+4. **Runtime & Quality Gate Enforcement:**
+   - `npm run dev` MUST default to port `3303` (`next dev -p 3303`). Never alter the default dev port without updating `package.json`, `AGENTS.md`, and `docs/ENGINEERING_NOTES.md`.
+   - Never yield code changes without passing `npm run check` and verifying rendered UI / runtime behavior when UI or behavior is touched.
 
 ## Code Style
 - TypeScript strict mode, no `any`
@@ -54,8 +71,11 @@ src/
 public/
   sites/<site>/     # Source-specific images, fonts, video, and other assets
 docs/
-  research/<site>/  # Page brief, asset map, and inspection evidence
-  design-references/ # Screenshots and visual references
+  ENGINEERING_NOTES.md  # Architecture decisions, developer notes, runtime invariants
+  BUGS.md               # Strict bug & incident registry (open, resolved, known gaps)
+  RELEASE_NOTES.md      # Detailed release notes per milestone/version
+  research/<site>/      # Page brief, asset map, and inspection evidence
+  design-references/    # Screenshots and visual references
 scripts/            # Asset download scripts
 .agents/
   skills/
@@ -63,6 +83,7 @@ scripts/            # Asset download scripts
 .claude/
   commands/
     clone-website.md # Thin Claude Code invocation bridge
+CHANGELOG.md        # Keep a Changelog version history
 ```
 
 ## Agent Workflow

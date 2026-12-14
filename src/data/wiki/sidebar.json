@@ -1,0 +1,2183 @@
+{
+  "sections": [
+    {
+      "label": "GUIDES",
+      "categories": [
+        {
+          "title": null,
+          "apps": [
+            {
+              "name": "connect an ai assistant",
+              "label": "Connect an AI assistant",
+              "titleParts": [
+                {
+                  "text": "Connect an AI assistant",
+                  "accent": false
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/connect-ai.svg",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/connect-ai/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "1. Find your app's command",
+                  "href": "/wiki/apps/connect-ai/find-your-app"
+                },
+                {
+                  "type": "link",
+                  "label": "2. Claude desktop app",
+                  "href": "/wiki/apps/connect-ai/claude-desktop"
+                },
+                {
+                  "type": "link",
+                  "label": "2. Claude Code",
+                  "href": "/wiki/apps/connect-ai/claude-code"
+                },
+                {
+                  "type": "link",
+                  "label": "2. Codex and ChatGPT",
+                  "href": "/wiki/apps/connect-ai/codex-chatgpt"
+                },
+                {
+                  "type": "link",
+                  "label": "2. Cursor",
+                  "href": "/wiki/apps/connect-ai/cursor"
+                },
+                {
+                  "type": "link",
+                  "label": "2. VS Code with Copilot",
+                  "href": "/wiki/apps/connect-ai/vs-code"
+                },
+                {
+                  "type": "link",
+                  "label": "2. Other assistants",
+                  "href": "/wiki/apps/connect-ai/other-assistants"
+                },
+                {
+                  "type": "link",
+                  "label": "3. Try it out",
+                  "href": "/wiki/apps/connect-ai/try-it-out"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/connect-ai/troubleshooting"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "OFFICIAL APPS",
+      "categories": [
+        {
+          "title": "AI and generative media",
+          "apps": [
+            {
+              "name": "artcraft studio",
+              "label": "ArtCraft Studio",
+              "titleParts": [
+                {
+                  "text": "ArtCraft Studio",
+                  "accent": false
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/artcraft-studio.svg",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/artcraft-studio/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/artcraft-studio/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/artcraft-studio/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/artcraft-studio/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/artcraft-studio/troubleshooting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Graphics and design",
+          "apps": [
+            {
+              "name": "photocraft",
+              "label": "PhotoCraft",
+              "titleParts": [
+                {
+                  "text": "Photo",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#7fb0ff",
+                  "light": "#1a5bc4"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/photocraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/photocraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/photocraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/photocraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/photocraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "File formats",
+                  "href": "/wiki/apps/photocraft/file-formats"
+                },
+                {
+                  "type": "link",
+                  "label": "Automation and AI agents",
+                  "href": "/wiki/apps/photocraft/automation"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/photocraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "vectorcraft",
+              "label": "VectorCraft",
+              "titleParts": [
+                {
+                  "text": "Vector",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#ff8a70",
+                  "light": "#b83a24"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/vectorcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/vectorcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/vectorcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/vectorcraft/install-update"
+                },
+                {
+                  "type": "parent",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/vectorcraft/workflows",
+                  "children": [
+                    {
+                      "type": "category",
+                      "label": "Documents and artboards",
+                      "href": "/wiki/apps/vectorcraft/workflows/documents",
+                      "count": "7",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Documents",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Set up a document and artboards",
+                              "href": "/wiki/apps/vectorcraft/set-up-documents-and-artboards"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Start documents from a template",
+                              "href": "/wiki/apps/vectorcraft/start-from-a-template"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Artboards",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Manage artboards",
+                              "href": "/wiki/apps/vectorcraft/manage-artboards"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Set up artboards for video",
+                              "href": "/wiki/apps/vectorcraft/set-up-artboards-for-video"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Rulers, grids and guides",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Lay out pages with guides",
+                              "href": "/wiki/apps/vectorcraft/lay-out-pages-with-guides"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Snap and align with Smart Guides",
+                              "href": "/wiki/apps/vectorcraft/snap-with-smart-guides"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Draw on the grid",
+                              "href": "/wiki/apps/vectorcraft/draw-on-the-grid"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "View and navigate",
+                      "href": "/wiki/apps/vectorcraft/workflows/view",
+                      "count": "7",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Zoom and pan",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Zoom and pan the canvas",
+                              "href": "/wiki/apps/vectorcraft/zoom-and-pan-the-canvas"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Find your place with the Navigator panel",
+                              "href": "/wiki/apps/vectorcraft/find-your-place-with-the-navigator"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Rotate the view",
+                              "href": "/wiki/apps/vectorcraft/rotate-the-view"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Save and recall views",
+                              "href": "/wiki/apps/vectorcraft/save-and-recall-views"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Screen modes and windows",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Switch between Outline, Preview and Pixel Preview",
+                              "href": "/wiki/apps/vectorcraft/switch-outline-and-preview-modes"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Work in several windows",
+                              "href": "/wiki/apps/vectorcraft/work-in-several-windows"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Present artwork and use screen modes",
+                              "href": "/wiki/apps/vectorcraft/present-and-use-screen-modes"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Select and transform",
+                      "href": "/wiki/apps/vectorcraft/workflows/select",
+                      "count": "6",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Selecting",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Select and move objects",
+                              "href": "/wiki/apps/vectorcraft/select-and-move-objects"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Select artwork",
+                              "href": "/wiki/apps/vectorcraft/select-artwork"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Transforming",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Rotate, reflect, scale and shear objects",
+                              "href": "/wiki/apps/vectorcraft/rotate-reflect-scale-and-shear-objects"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Distort with the Free Transform tool",
+                              "href": "/wiki/apps/vectorcraft/distort-with-the-free-transform-tool"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Transform strokes, corners and patterns",
+                              "href": "/wiki/apps/vectorcraft/transform-strokes-corners-and-patterns"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Draw and transform shapes",
+                              "href": "/wiki/apps/vectorcraft/draw-and-transform-shapes"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Draw and edit",
+                      "href": "/wiki/apps/vectorcraft/workflows/draw",
+                      "count": "9",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Paths",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Draw and edit paths",
+                              "href": "/wiki/apps/vectorcraft/draw-and-edit-paths"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Set path direction and fill rule",
+                              "href": "/wiki/apps/vectorcraft/set-path-direction-and-fill-rule"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Reshape with the warp tools",
+                              "href": "/wiki/apps/vectorcraft/reshape-with-warp-tools"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Cut, join and refine paths",
+                              "href": "/wiki/apps/vectorcraft/cut-join-and-refine-paths"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Expand objects into paths",
+                              "href": "/wiki/apps/vectorcraft/expand-objects-into-paths"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Freehand",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Sketch and ink a drawing",
+                              "href": "/wiki/apps/vectorcraft/sketch-and-ink-a-drawing"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Drawing aids",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Draw behind and inside objects",
+                              "href": "/wiki/apps/vectorcraft/draw-behind-and-inside"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Draw in perspective",
+                              "href": "/wiki/apps/vectorcraft/draw-in-perspective"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Measure and dimension",
+                              "href": "/wiki/apps/vectorcraft/measure-and-dimension"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Images and data",
+                      "href": "/wiki/apps/vectorcraft/workflows/images",
+                      "count": "6",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Images",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Trace an image",
+                              "href": "/wiki/apps/vectorcraft/trace-an-image"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Work with placed images",
+                              "href": "/wiki/apps/vectorcraft/work-with-placed-images"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Adjust the colors of an image",
+                              "href": "/wiki/apps/vectorcraft/adjust-image-colors"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Check image resolution and color mode",
+                              "href": "/wiki/apps/vectorcraft/check-image-resolution-and-color"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Place documents and PDF pages",
+                              "href": "/wiki/apps/vectorcraft/place-linked-documents"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Graphs and data",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Make graphs and data-driven art",
+                              "href": "/wiki/apps/vectorcraft/make-graphs-and-data-driven-art"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Color and paint",
+                      "href": "/wiki/apps/vectorcraft/workflows/color",
+                      "count": "10",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Color",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Fill, stroke and color",
+                              "href": "/wiki/apps/vectorcraft/fill-stroke-and-color"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Recolor artwork",
+                              "href": "/wiki/apps/vectorcraft/recolor-artwork"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Adjust the colors of artwork",
+                              "href": "/wiki/apps/vectorcraft/adjust-artwork-colors"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Organize swatches and color groups",
+                              "href": "/wiki/apps/vectorcraft/organize-swatches-and-color-groups"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Use swatch libraries",
+                              "href": "/wiki/apps/vectorcraft/use-swatch-libraries"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Pick and sample colors",
+                              "href": "/wiki/apps/vectorcraft/pick-and-sample-colors"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Gradients",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Paint with freeform gradients",
+                              "href": "/wiki/apps/vectorcraft/paint-with-freeform-gradients"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Save and reuse gradients",
+                              "href": "/wiki/apps/vectorcraft/save-and-reuse-gradients"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Brushes",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Style strokes with dashes, arrowheads and profiles",
+                              "href": "/wiki/apps/vectorcraft/style-strokes"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Paint with brushes and variable widths",
+                              "href": "/wiki/apps/vectorcraft/paint-with-brushes"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Effects and appearance",
+                      "href": "/wiki/apps/vectorcraft/workflows/effects",
+                      "count": "9",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Effects",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Make patterns, blends and repeats",
+                              "href": "/wiki/apps/vectorcraft/make-patterns-blends-and-repeats"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Apply effects and appearance",
+                              "href": "/wiki/apps/vectorcraft/apply-effects-and-appearance"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Warp and distort with effects",
+                              "href": "/wiki/apps/vectorcraft/warp-and-distort-with-effects"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Change paths with effects",
+                              "href": "/wiki/apps/vectorcraft/change-paths-with-effects"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Add shadows, glows and scribbles",
+                              "href": "/wiki/apps/vectorcraft/add-shadows-glows-and-scribbles"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Adjust colors with effects",
+                              "href": "/wiki/apps/vectorcraft/adjust-colors-with-effects"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Make 3D artwork",
+                              "href": "/wiki/apps/vectorcraft/make-3d-artwork"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Transparency and masks",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Mask artwork",
+                              "href": "/wiki/apps/vectorcraft/mask-artwork"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Styles",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Manage graphic styles",
+                              "href": "/wiki/apps/vectorcraft/manage-graphic-styles"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Type",
+                      "href": "/wiki/apps/vectorcraft/workflows/type",
+                      "count": "12",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Setting type",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Add and style type",
+                              "href": "/wiki/apps/vectorcraft/add-and-style-type"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Choose fonts",
+                              "href": "/wiki/apps/vectorcraft/choose-fonts"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Find and replace fonts",
+                              "href": "/wiki/apps/vectorcraft/find-and-replace-fonts"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Place text from other files",
+                              "href": "/wiki/apps/vectorcraft/place-text-from-files"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Change case and clean up text",
+                              "href": "/wiki/apps/vectorcraft/clean-up-text"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Type layout",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Work with styles and long text",
+                              "href": "/wiki/apps/vectorcraft/work-with-styles-and-long-text"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Make lists and fit type to its frame",
+                              "href": "/wiki/apps/vectorcraft/make-lists-and-fit-type"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Split and join type objects",
+                              "href": "/wiki/apps/vectorcraft/split-and-join-type"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Languages and spelling",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Check spelling",
+                              "href": "/wiki/apps/vectorcraft/check-spelling"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Set type in other languages",
+                              "href": "/wiki/apps/vectorcraft/set-type-for-other-languages"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Set Japanese type",
+                              "href": "/wiki/apps/vectorcraft/set-japanese-type"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Set right-to-left and Indic type",
+                              "href": "/wiki/apps/vectorcraft/set-right-to-left-and-indic-type"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Organize",
+                      "href": "/wiki/apps/vectorcraft/workflows/organize",
+                      "count": "6",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Arrange and align",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Arrange, group and align",
+                              "href": "/wiki/apps/vectorcraft/arrange-group-and-align"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Edit in isolation mode",
+                              "href": "/wiki/apps/vectorcraft/edit-in-isolation-mode"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Align anchor points and guides",
+                              "href": "/wiki/apps/vectorcraft/align-anchor-points-and-guides"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Combine and cut shapes",
+                              "href": "/wiki/apps/vectorcraft/combine-and-cut-shapes"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Layers and symbols",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Organize with layers and symbols",
+                              "href": "/wiki/apps/vectorcraft/organize-with-layers-and-symbols"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Move, copy and merge layers",
+                              "href": "/wiki/apps/vectorcraft/rearrange-and-merge-layers"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Files and formats",
+                      "href": "/wiki/apps/vectorcraft/workflows/files",
+                      "count": "8",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Open and save",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Open and save files",
+                              "href": "/wiki/apps/vectorcraft/open-and-save-files"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Copy and paste between apps",
+                              "href": "/wiki/apps/vectorcraft/copy-and-paste-between-apps"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Package a document with its links and fonts",
+                              "href": "/wiki/apps/vectorcraft/package-a-document"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Drag files into VectorCraft",
+                              "href": "/wiki/apps/vectorcraft/drop-files-into-vectorcraft"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Formats",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Save for older versions and other apps",
+                              "href": "/wiki/apps/vectorcraft/save-for-older-versions-and-other-apps"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Open and place PDF and .ai pages",
+                              "href": "/wiki/apps/vectorcraft/open-pdf-and-ai-pages"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Open and place DXF drawings",
+                              "href": "/wiki/apps/vectorcraft/open-and-place-dxf-drawings"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Place text from text and word processor files",
+                              "href": "/wiki/apps/vectorcraft/place-text-from-documents"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Export",
+                      "href": "/wiki/apps/vectorcraft/workflows/export",
+                      "count": "6",
+                      "children": [
+                        {
+                          "type": "link",
+                          "label": "Export for screens and the web",
+                          "href": "/wiki/apps/vectorcraft/export-for-screens-and-the-web"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Slice artwork for the web",
+                          "href": "/wiki/apps/vectorcraft/slice-artwork-for-the-web"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Save PDF files for print and sharing",
+                          "href": "/wiki/apps/vectorcraft/save-pdf-files"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Create and share PDF presets",
+                          "href": "/wiki/apps/vectorcraft/manage-pdf-presets"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Export 3D objects as mesh files",
+                          "href": "/wiki/apps/vectorcraft/export-3d-objects"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Follow and cancel long exports",
+                          "href": "/wiki/apps/vectorcraft/follow-and-cancel-exports"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Print and color management",
+                      "href": "/wiki/apps/vectorcraft/workflows/print",
+                      "count": "6",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Print",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Print your artwork",
+                              "href": "/wiki/apps/vectorcraft/print-your-artwork"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Print color separations",
+                              "href": "/wiki/apps/vectorcraft/print-color-separations"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Trap colors where inks meet",
+                              "href": "/wiki/apps/vectorcraft/trap-colors-between-inks"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Print a large poster",
+                              "href": "/wiki/apps/vectorcraft/print-tiling"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Color management",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Manage color and proof for print",
+                              "href": "/wiki/apps/vectorcraft/manage-color-and-proof"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Prepare artwork for CMYK printing",
+                              "href": "/wiki/apps/vectorcraft/prepare-artwork-for-cmyk-print"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Automate",
+                      "href": "/wiki/apps/vectorcraft/workflows/automate",
+                      "count": "6",
+                      "children": [
+                        {
+                          "type": "link",
+                          "label": "Automate VectorCraft",
+                          "href": "/wiki/apps/vectorcraft/automate-vectorcraft"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Save, load and share action sets",
+                          "href": "/wiki/apps/vectorcraft/share-action-sets"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Run scripts",
+                          "href": "/wiki/apps/vectorcraft/run-scripts"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Write a script",
+                          "href": "/wiki/apps/vectorcraft/write-a-script"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Convert files from the command line",
+                          "href": "/wiki/apps/vectorcraft/convert-files-from-the-command-line"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Write command steps for vectorcraft-cli",
+                          "href": "/wiki/apps/vectorcraft/write-command-steps"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Customize and extend",
+                      "href": "/wiki/apps/vectorcraft/workflows/customize",
+                      "count": "7",
+                      "children": [
+                        {
+                          "type": "subcategory",
+                          "label": "Workspace",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Customize the workspace",
+                              "href": "/wiki/apps/vectorcraft/customize-the-workspace"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Customize keyboard shortcuts",
+                              "href": "/wiki/apps/vectorcraft/customize-keyboard-shortcuts"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Change the look and language of VectorCraft",
+                              "href": "/wiki/apps/vectorcraft/change-the-look-and-language"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Back up and move your settings",
+                              "href": "/wiki/apps/vectorcraft/back-up-and-move-your-settings"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Work on a touch screen",
+                              "href": "/wiki/apps/vectorcraft/work-on-a-touch-screen"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "subcategory",
+                          "label": "Plug-ins",
+                          "href": null,
+                          "count": null,
+                          "children": [
+                            {
+                              "type": "link",
+                              "label": "Use the built-in plug-ins",
+                              "href": "/wiki/apps/vectorcraft/built-in-plug-ins"
+                            },
+                            {
+                              "type": "link",
+                              "label": "Install and manage plug-ins",
+                              "href": "/wiki/apps/vectorcraft/install-and-manage-plug-ins"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "category",
+                      "label": "Reference",
+                      "href": "/wiki/apps/vectorcraft/workflows/reference",
+                      "count": "10",
+                      "children": [
+                        {
+                          "type": "link",
+                          "label": "Keyboard shortcuts",
+                          "href": "/wiki/apps/vectorcraft/keyboard-shortcuts"
+                        },
+                        {
+                          "type": "link",
+                          "label": "File and Edit menus",
+                          "href": "/wiki/apps/vectorcraft/file-and-edit-menus"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Object menu",
+                          "href": "/wiki/apps/vectorcraft/object-menu"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Type, Select and Effect menus",
+                          "href": "/wiki/apps/vectorcraft/type-select-and-effect-menus"
+                        },
+                        {
+                          "type": "link",
+                          "label": "View, Window and Help menus",
+                          "href": "/wiki/apps/vectorcraft/view-window-and-help-menus"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Tools reference",
+                          "href": "/wiki/apps/vectorcraft/tools-reference"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Glossary",
+                          "href": "/wiki/apps/vectorcraft/glossary"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Command reference",
+                          "href": "/wiki/apps/vectorcraft/command-reference"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Right-click menus",
+                          "href": "/wiki/apps/vectorcraft/right-click-menus"
+                        },
+                        {
+                          "type": "link",
+                          "label": "Panels",
+                          "href": "/wiki/apps/vectorcraft/panels"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/vectorcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Preferences",
+                  "href": "/wiki/apps/vectorcraft/preferences"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/vectorcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "lightcraft",
+              "label": "LightCraft",
+              "titleParts": [
+                {
+                  "text": "Light",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#ffc14d",
+                  "light": "#8a5800"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/lightcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/lightcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/lightcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/lightcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/lightcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Move over from Lightroom",
+                  "href": "/wiki/apps/lightcraft/lightroom"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/lightcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/lightcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "designcraft",
+              "label": "DesignCraft",
+              "titleParts": [
+                {
+                  "text": "Design",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#a6e04a",
+                  "light": "#457008"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/designcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/designcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/designcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/designcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/designcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "InDesign files",
+                  "href": "/wiki/apps/designcraft/indesign-files"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/designcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/designcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "figcraft",
+              "label": "FigCraft",
+              "titleParts": [
+                {
+                  "text": "Fig",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#3fe6ae",
+                  "light": "#017a54"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/figcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/figcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/figcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/figcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/figcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Live sessions",
+                  "href": "/wiki/apps/figcraft/live-sessions"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/figcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/figcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "texturecraft",
+              "label": "TextureCraft",
+              "titleParts": [
+                {
+                  "text": "Texture",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#e58a4e",
+                  "light": "#9c4a15"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/texturecraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/texturecraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/texturecraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/texturecraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/texturecraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/texturecraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/texturecraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "materialcraft",
+              "label": "MaterialCraft",
+              "titleParts": [
+                {
+                  "text": "Material",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#4fc4d6",
+                  "light": "#0e6674"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/materialcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/materialcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/materialcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/materialcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/materialcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/materialcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "stencilcraft",
+              "label": "StencilCraft",
+              "titleParts": [
+                {
+                  "text": "Stencil",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#cf98e0",
+                  "light": "#5c1870"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/stencilcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/stencilcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/stencilcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/stencilcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/stencilcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/stencilcraft/troubleshooting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Video and effects",
+          "apps": [
+            {
+              "name": "filmcraft",
+              "label": "FilmCraft",
+              "titleParts": [
+                {
+                  "text": "Film",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#b69cff",
+                  "light": "#6a3fd6"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/filmcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/filmcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/filmcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/filmcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/filmcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/filmcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/filmcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "effectcraft",
+              "label": "EffectCraft",
+              "titleParts": [
+                {
+                  "text": "Effect",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#ff7ab8",
+                  "light": "#b0206c"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/effectcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/effectcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/effectcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/effectcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/effectcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "After Effects projects",
+                  "href": "/wiki/apps/effectcraft/after-effects"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/effectcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/effectcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "anicraft",
+              "label": "AniCraft",
+              "titleParts": [
+                {
+                  "text": "Ani",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#e8d84a",
+                  "light": "#706500"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/anicraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/anicraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/anicraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/anicraft/install-update"
+                },
+                {
+                  "type": "parent",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/anicraft/workflows",
+                  "children": [
+                    {
+                      "type": "link",
+                      "label": "Drawing",
+                      "href": "/wiki/apps/anicraft/drawing"
+                    },
+                    {
+                      "type": "link",
+                      "label": "Stroke vs Fill",
+                      "href": "/wiki/apps/anicraft/stroke-vs-fill"
+                    },
+                    {
+                      "type": "link",
+                      "label": "What is vector art?",
+                      "href": "/wiki/apps/anicraft/what-is-vector-art"
+                    }
+                  ]
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/anicraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "AniCraft: A Beginner's Guide",
+                  "href": "/wiki/apps/anicraft/anicraft-a-beginner-s-guide"
+                },
+                {
+                  "type": "link",
+                  "label": "Animating",
+                  "href": "/wiki/apps/anicraft/animating"
+                },
+                {
+                  "type": "link",
+                  "label": "Combining and Cutting Shapes",
+                  "href": "/wiki/apps/anicraft/combining-and-cutting-shapes"
+                },
+                {
+                  "type": "link",
+                  "label": "Frame-by-Frame Animation",
+                  "href": "/wiki/apps/anicraft/frame-by-frame-animation"
+                },
+                {
+                  "type": "link",
+                  "label": "Keyframe Animation",
+                  "href": "/wiki/apps/anicraft/keyframe-animation"
+                },
+                {
+                  "type": "link",
+                  "label": "Symbols",
+                  "href": "/wiki/apps/anicraft/symbols"
+                },
+                {
+                  "type": "link",
+                  "label": "The Timeline",
+                  "href": "/wiki/apps/anicraft/the-timeline"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/anicraft/troubleshooting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Audio",
+          "apps": [
+            {
+              "name": "soundcraft",
+              "label": "SoundCraft",
+              "titleParts": [
+                {
+                  "text": "Sound",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#52d1ea",
+                  "light": "#0b6f82"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/soundcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/soundcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/soundcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/soundcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/soundcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/soundcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/soundcraft/troubleshooting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "CAD and drafting",
+          "apps": [
+            {
+              "name": "cadcraft",
+              "label": "CADCraft",
+              "titleParts": [
+                {
+                  "text": "CAD",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#4cc7e6",
+                  "light": "#09596d"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/cadcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/cadcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/cadcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/cadcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/cadcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "DWG and DXF files",
+                  "href": "/wiki/apps/cadcraft/files"
+                },
+                {
+                  "type": "link",
+                  "label": "Scripts, LISP and AI agents",
+                  "href": "/wiki/apps/cadcraft/automation"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/cadcraft/troubleshooting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Office",
+          "apps": [
+            {
+              "name": "wordcraft",
+              "label": "WordCraft",
+              "titleParts": [
+                {
+                  "text": "Word",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#8da2fb",
+                  "light": "#253e99"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/wordcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/wordcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/wordcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/wordcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/wordcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Languages and spelling",
+                  "href": "/wiki/apps/wordcraft/languages"
+                },
+                {
+                  "type": "link",
+                  "label": "Zotero",
+                  "href": "/wiki/apps/wordcraft/zotero"
+                },
+                {
+                  "type": "link",
+                  "label": "Document recovery",
+                  "href": "/wiki/apps/wordcraft/recovery"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/wordcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/wordcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "gridcraft",
+              "label": "GridCraft",
+              "titleParts": [
+                {
+                  "text": "Grid",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#5ee089",
+                  "light": "#136938"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/gridcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/gridcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/gridcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/gridcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/gridcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/gridcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/gridcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "deckcraft",
+              "label": "DeckCraft",
+              "titleParts": [
+                {
+                  "text": "Deck",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#ff9657",
+                  "light": "#ad4306"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/deckcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/deckcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/deckcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/deckcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/deckcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Slide shows",
+                  "href": "/wiki/apps/deckcraft/slide-shows"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/deckcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/deckcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "pdfcraft",
+              "label": "PdfCraft",
+              "titleParts": [
+                {
+                  "text": "Pdf",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#f23a62",
+                  "light": "#b70228"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/pdfcraft.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/pdfcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/pdfcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/pdfcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/pdfcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Organize pages",
+                  "href": "/wiki/apps/pdfcraft/organize-pages"
+                },
+                {
+                  "type": "link",
+                  "label": "Forms and signing",
+                  "href": "/wiki/apps/pdfcraft/forms-and-signing"
+                },
+                {
+                  "type": "link",
+                  "label": "AI agents",
+                  "href": "/wiki/apps/pdfcraft/ai-agents"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/pdfcraft/troubleshooting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Developer tools",
+          "apps": [
+            {
+              "name": "craft anything",
+              "label": "CraftAnything",
+              "titleParts": [
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#74aaff",
+                  "light": "#1659c4"
+                },
+                {
+                  "text": " Anything",
+                  "accent": false
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/craft-anything.webp",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/craft-anything/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/craft-anything/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/craft-anything/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/craft-anything/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/craft-anything/troubleshooting"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "THIRD-PARTY APPS",
+      "categories": [
+        {
+          "title": null,
+          "apps": [
+            {
+              "name": "solidcraft",
+              "label": "SolidCraft",
+              "titleParts": [
+                {
+                  "text": "Solid",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#a5adc0",
+                  "light": "#5c6372"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/solidcraft.png",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/solidcraft/overview"
+                },
+                {
+                  "type": "link",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/solidcraft/getting-started"
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/solidcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/solidcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/solidcraft/troubleshooting"
+                }
+              ]
+            },
+            {
+              "name": "mailcraft",
+              "label": "MailCraft",
+              "titleParts": [
+                {
+                  "text": "Mail",
+                  "accent": false
+                },
+                {
+                  "text": "Craft",
+                  "accent": true,
+                  "dark": "#a5adc0",
+                  "light": "#5c6372"
+                }
+              ],
+              "icon": "/sites/craft-wiki/assets/apps/mailcraft.png",
+              "items": [
+                {
+                  "type": "link",
+                  "label": "Overview",
+                  "href": "/wiki/apps/mailcraft/overview"
+                },
+                {
+                  "type": "parent",
+                  "label": "Getting started",
+                  "href": "/wiki/apps/mailcraft/getting-started",
+                  "children": [
+                    {
+                      "type": "link",
+                      "label": "Google app password",
+                      "href": "/wiki/apps/mailcraft/google-app-password"
+                    }
+                  ]
+                },
+                {
+                  "type": "link",
+                  "label": "Install and update",
+                  "href": "/wiki/apps/mailcraft/install-update"
+                },
+                {
+                  "type": "link",
+                  "label": "Workflows",
+                  "href": "/wiki/apps/mailcraft/workflows"
+                },
+                {
+                  "type": "link",
+                  "label": "Security",
+                  "href": "/wiki/apps/mailcraft/security"
+                },
+                {
+                  "type": "link",
+                  "label": "Help and support",
+                  "href": "/wiki/apps/mailcraft/support"
+                },
+                {
+                  "type": "link",
+                  "label": "Troubleshooting",
+                  "href": "/wiki/apps/mailcraft/troubleshooting"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

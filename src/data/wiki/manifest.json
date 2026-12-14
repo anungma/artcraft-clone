@@ -1,0 +1,2053 @@
+{
+  "": {
+    "key": "__home__",
+    "title": "Craft Wiki",
+    "description": "Guides for ArtCraft and the Craft Apps.",
+    "isHome": true,
+    "isEdit": false
+  },
+  "about": {
+    "key": "about",
+    "title": "About Craft Wiki",
+    "description": "Who runs Craft Wiki and how its guides are written.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/ai-agents": {
+    "key": "apps__anicraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant draw, animate, tween and export with AniCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/anicraft-a-beginner-s-guide": {
+    "key": "apps__anicraft__anicraft-a-beginner-s-guide",
+    "title": "AniCraft: A Beginner's Guide",
+    "description": "",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/animating": {
+    "key": "apps__anicraft__animating",
+    "title": "Animating",
+    "description": "Follow these tutorials to start creating animations in AniCraft",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/combining-and-cutting-shapes": {
+    "key": "apps__anicraft__combining-and-cutting-shapes",
+    "title": "Combining and Cutting Shapes",
+    "description": "Learn how AniCraft uses automatic boolean operations to sculpt shapes.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/drawing": {
+    "key": "apps__anicraft__drawing",
+    "title": "Drawing",
+    "description": "Understand AniCraft's unique approach to vector drawing",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/frame-by-frame-animation": {
+    "key": "apps__anicraft__frame-by-frame-animation",
+    "title": "Frame-by-Frame Animation",
+    "description": "Learn how to create frame-by-frame animation.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/getting-started": {
+    "key": "apps__anicraft__getting-started",
+    "title": "Getting started",
+    "description": "Install AniCraft, draw vector artwork on the stage, create keyframes and tweens, and export your animation.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/install-update": {
+    "key": "apps__anicraft__install-update",
+    "title": "Install and update",
+    "description": "Download AniCraft for Windows, macOS, Linux or FreeBSD, run it in a web browser, and build from source.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/keyframe-animation": {
+    "key": "apps__anicraft__keyframe-animation",
+    "title": "Keyframe Animation",
+    "description": "Learn the basics of keyframe animation and interpolation",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/overview": {
+    "key": "apps__anicraft__overview",
+    "title": "AniCraft",
+    "description": "An open-source 2D vector animation studio written from scratch in pure Rust.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/stroke-vs-fill": {
+    "key": "apps__anicraft__stroke-vs-fill",
+    "title": "Stroke vs Fill",
+    "description": "Understanding the two key components of a vector shape",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/symbols": {
+    "key": "apps__anicraft__symbols",
+    "title": "Symbols",
+    "description": "Understanding the basics of Symbols in AniCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/the-timeline": {
+    "key": "apps__anicraft__the-timeline",
+    "title": "The Timeline",
+    "description": "Learn the basics of the timeline",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/troubleshooting": {
+    "key": "apps__anicraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common issues with AniCraft, locate log files, and get help.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/what-is-vector-art": {
+    "key": "apps__anicraft__what-is-vector-art",
+    "title": "What is vector art?",
+    "description": "Understand the difference between vector and raster art",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/anicraft/workflows": {
+    "key": "apps__anicraft__workflows",
+    "title": "Workflows",
+    "description": "Master tools, symbols, nested timelines, easing curves, and command palette navigation in AniCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/artcraft-studio/getting-started": {
+    "key": "apps__artcraft-studio__getting-started",
+    "title": "Getting started",
+    "description": "Install ArtCraft Studio, sign in, and generate and download your first image.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/artcraft-studio/install-update": {
+    "key": "apps__artcraft-studio__install-update",
+    "title": "Install and update",
+    "description": "Download ArtCraft Studio for Windows, macOS or Linux, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/artcraft-studio/overview": {
+    "key": "apps__artcraft-studio__overview",
+    "title": "ArtCraft Studio",
+    "description": "A desktop studio for AI image, video, audio and 3D creation, with a 2D canvas and a 3D stage for precise control.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/artcraft-studio/troubleshooting": {
+    "key": "apps__artcraft-studio__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common ArtCraft Studio problems with signing in, credits, connected accounts and downloads.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/artcraft-studio/workflows": {
+    "key": "apps__artcraft-studio__workflows",
+    "title": "Workflows",
+    "description": "Images, video, audio, the Image Editor, the 3D Stage, My Library, credits and connected accounts in ArtCraft Studio.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/cadcraft/automation": {
+    "key": "apps__cadcraft__automation",
+    "title": "Scripts, LISP and AI agents",
+    "description": "Automate CADCraft with scripts, LISP routines, command aliases, the cadcraft-cli tool and AI agents over MCP.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/cadcraft/files": {
+    "key": "apps__cadcraft__files",
+    "title": "DWG and DXF files",
+    "description": "Open, save and export DWG and DXF drawings in CADCraft, and what is kept when you do.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/cadcraft/getting-started": {
+    "key": "apps__cadcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install CADCraft, draw your first shapes at the command line and save them as DXF or DWG.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/cadcraft/install-update": {
+    "key": "apps__cadcraft__install-update",
+    "title": "Install and update",
+    "description": "Download CADCraft for Windows, macOS, Linux or FreeBSD, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/cadcraft/overview": {
+    "key": "apps__cadcraft__overview",
+    "title": "CADCraft",
+    "description": "A free, open-source 2D CAD app with a command line, object snaps, layers, dimensions and DXF and DWG files.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/cadcraft/troubleshooting": {
+    "key": "apps__cadcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with CADCraft, get back unsaved drawings, and find its log.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/cadcraft/workflows": {
+    "key": "apps__cadcraft__workflows",
+    "title": "Workflows",
+    "description": "Precise drawing, editing, layers, dimensions, hatches, blocks, layouts and plotting in CADCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/claude-code": {
+    "key": "apps__connect-ai__claude-code",
+    "title": "Step 2: Claude Code",
+    "description": "Connect a Craft app to Claude Code with one command.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/claude-desktop": {
+    "key": "apps__connect-ai__claude-desktop",
+    "title": "Step 2: Claude desktop app",
+    "description": "Connect a Craft app to the Claude desktop app on Windows or macOS, step by step.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/codex-chatgpt": {
+    "key": "apps__connect-ai__codex-chatgpt",
+    "title": "Step 2: Codex and the ChatGPT desktop app",
+    "description": "Connect a Craft app to OpenAI's Codex and the ChatGPT desktop app.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/cursor": {
+    "key": "apps__connect-ai__cursor",
+    "title": "Step 2: Cursor",
+    "description": "Connect a Craft app to the Cursor code editor.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/find-your-app": {
+    "key": "apps__connect-ai__find-your-app",
+    "title": "Step 1: Find your app's command",
+    "description": "Find the Craft app's helper program on Windows, macOS or Linux, and check that it runs.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/other-assistants": {
+    "key": "apps__connect-ai__other-assistants",
+    "title": "Step 2: Other assistants",
+    "description": "Connect a Craft app to any assistant that supports MCP.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/overview": {
+    "key": "apps__connect-ai__overview",
+    "title": "Connect an AI assistant",
+    "description": "A step-by-step, beginner-friendly guide to connecting Claude, ChatGPT, Cursor or Copilot to a Craft app over MCP.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/troubleshooting": {
+    "key": "apps__connect-ai__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix the common problems when connecting an AI assistant to a Craft app.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/try-it-out": {
+    "key": "apps__connect-ai__try-it-out",
+    "title": "Step 3: Try it out",
+    "description": "Check that your assistant can use the Craft app, and give it a first task.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/connect-ai/vs-code": {
+    "key": "apps__connect-ai__vs-code",
+    "title": "Step 2: VS Code with GitHub Copilot",
+    "description": "Connect a Craft app to GitHub Copilot in Visual Studio Code.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/craft-anything/getting-started": {
+    "key": "apps__craft-anything__getting-started",
+    "title": "Getting started",
+    "description": "Install Craft Anything, connect Claude Code and rebuild your first website.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/craft-anything/install-update": {
+    "key": "apps__craft-anything__install-update",
+    "title": "Install and update",
+    "description": "Download Craft Anything for Windows, macOS, Linux or FreeBSD, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/craft-anything/overview": {
+    "key": "apps__craft-anything__overview",
+    "title": "Craft Anything",
+    "description": "See how a website, app or game works, then have a coding agent build your own version of it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/craft-anything/troubleshooting": {
+    "key": "apps__craft-anything__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with Craft Anything, and find its log when something goes wrong.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/craft-anything/workflows": {
+    "key": "apps__craft-anything__workflows",
+    "title": "Workflows",
+    "description": "Recreate websites, apps and games, work on your own project, study a program, and drive Craft Anything from the command line or an agent.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/deckcraft/ai-agents": {
+    "key": "apps__deckcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant build and edit presentations with DeckCraft, and script DeckCraft from the command line.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/deckcraft/getting-started": {
+    "key": "apps__deckcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install DeckCraft, make your first presentation, present it and save it as .pptx or PDF.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/deckcraft/install-update": {
+    "key": "apps__deckcraft__install-update",
+    "title": "Install and update",
+    "description": "Download DeckCraft for Windows, macOS, Linux or FreeBSD, use it in a browser, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/deckcraft/overview": {
+    "key": "apps__deckcraft__overview",
+    "title": "DeckCraft",
+    "description": "An open-source presentation app with themes, layouts, charts, transitions and animations that opens and saves .pptx.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/deckcraft/slide-shows": {
+    "key": "apps__deckcraft__slide-shows",
+    "title": "Slide shows",
+    "description": "Present a DeckCraft presentation full screen or with Presenter View, and the keys to use while you present.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/deckcraft/troubleshooting": {
+    "key": "apps__deckcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with DeckCraft, get back unsaved work, and find its log when something goes wrong.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/deckcraft/workflows": {
+    "key": "apps__deckcraft__workflows",
+    "title": "Workflows",
+    "description": "Themes, slide masters, shapes, pictures, charts, transitions, animations, review and export in DeckCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/designcraft/ai-agents": {
+    "key": "apps__designcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude, Codex, Cursor or another AI assistant lay out and edit documents with DesignCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/designcraft/getting-started": {
+    "key": "apps__designcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install DesignCraft, look around the sample magazine, then make, save and export your first layout.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/designcraft/indesign-files": {
+    "key": "apps__designcraft__indesign-files",
+    "title": "InDesign files",
+    "description": "Open InDesign .idml, .indd and .indt files in DesignCraft, fix missing fonts and links, and export IDML back to InDesign.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/designcraft/install-update": {
+    "key": "apps__designcraft__install-update",
+    "title": "Install and update",
+    "description": "Download DesignCraft for Windows, macOS, Linux or FreeBSD, or run it in a browser, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/designcraft/overview": {
+    "key": "apps__designcraft__overview",
+    "title": "DesignCraft",
+    "description": "A free, open-source page layout app for print and screen, with spreads, threaded text, styles and PDF export.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/designcraft/troubleshooting": {
+    "key": "apps__designcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with DesignCraft, and find its log when something goes wrong.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/designcraft/workflows": {
+    "key": "apps__designcraft__workflows",
+    "title": "Workflows",
+    "description": "Pages, threaded text, styles, pictures, color, tables and export in DesignCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/effectcraft/after-effects": {
+    "key": "apps__effectcraft__after-effects",
+    "title": "After Effects projects",
+    "description": "Import After Effects projects (.aep and .aepx) into EffectCraft, export projects for After Effects, and what carries over.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/effectcraft/ai-agents": {
+    "key": "apps__effectcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant build, animate and render compositions with EffectCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/effectcraft/getting-started": {
+    "key": "apps__effectcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install EffectCraft, make a composition, animate a title, add an effect and render it as a video.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/effectcraft/install-update": {
+    "key": "apps__effectcraft__install-update",
+    "title": "Install and update",
+    "description": "Download EffectCraft for Windows, macOS, Linux or FreeBSD, run it in a browser, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/effectcraft/overview": {
+    "key": "apps__effectcraft__overview",
+    "title": "EffectCraft",
+    "description": "A free, open-source app for motion graphics, animated titles and visual effects, with panels and shortcuts that follow After Effects.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/effectcraft/troubleshooting": {
+    "key": "apps__effectcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix graphics-card problems, a slow first load in a browser, missing footage, drag and drop on Linux, and lost work in EffectCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/effectcraft/workflows": {
+    "key": "apps__effectcraft__workflows",
+    "title": "Workflows",
+    "description": "Footage and image sequences, keyframes, effects, rendering, Lottie and plug-ins in EffectCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/figcraft/ai-agents": {
+    "key": "apps__figcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant design with FigCraft through its MCP server, and script FigCraft from the command line.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/figcraft/getting-started": {
+    "key": "apps__figcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install FigCraft, design your first screen and save it as a .figcraft file.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/figcraft/install-update": {
+    "key": "apps__figcraft__install-update",
+    "title": "Install and update",
+    "description": "Download FigCraft for Windows, macOS, Linux or FreeBSD, use it in a browser, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/figcraft/live-sessions": {
+    "key": "apps__figcraft__live-sessions",
+    "title": "Live sessions",
+    "description": "Share a FigCraft file with a code, edit it together, and know what sharing sends where.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/figcraft/overview": {
+    "key": "apps__figcraft__overview",
+    "title": "FigCraft",
+    "description": "An open-source app for interface design and prototyping, with components, auto layout, variables, prototypes and live sessions.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/figcraft/troubleshooting": {
+    "key": "apps__figcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with FigCraft, get back unsaved work, and find its settings folder.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/figcraft/workflows": {
+    "key": "apps__figcraft__workflows",
+    "title": "Workflows",
+    "description": "Auto layout, components, variables, vectors, prototypes, Dev Mode, boards and export in FigCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/filmcraft/ai-agents": {
+    "key": "apps__filmcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant cut, grade, mix and export in FilmCraft over MCP.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/filmcraft/getting-started": {
+    "key": "apps__filmcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install FilmCraft, import your footage, cut a sequence and export it as a video file.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/filmcraft/install-update": {
+    "key": "apps__filmcraft__install-update",
+    "title": "Install and update",
+    "description": "Download FilmCraft for Windows, macOS, Linux or FreeBSD, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/filmcraft/overview": {
+    "key": "apps__filmcraft__overview",
+    "title": "FilmCraft",
+    "description": "An open-source, professional video editor for cutting, color, effects, titles, captions and sound.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/filmcraft/troubleshooting": {
+    "key": "apps__filmcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common FilmCraft problems, recover unsaved work and find the log for a bug report.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/filmcraft/workflows": {
+    "key": "apps__filmcraft__workflows",
+    "title": "Workflows",
+    "description": "Editing, trimming, color, effects, audio, titles, captions, export and interchange in FilmCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/gridcraft/ai-agents": {
+    "key": "apps__gridcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant read, edit and build workbooks with GridCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/gridcraft/getting-started": {
+    "key": "apps__gridcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install GridCraft, make your first workbook and save it as .xlsx or PDF.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/gridcraft/install-update": {
+    "key": "apps__gridcraft__install-update",
+    "title": "Install and update",
+    "description": "Download GridCraft for Windows, macOS, Linux or FreeBSD, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/gridcraft/overview": {
+    "key": "apps__gridcraft__overview",
+    "title": "GridCraft",
+    "description": "A fast, open-source spreadsheet app with a familiar workflow that opens and saves .xlsx.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/gridcraft/troubleshooting": {
+    "key": "apps__gridcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with GridCraft, and find its log when something goes wrong.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/gridcraft/workflows": {
+    "key": "apps__gridcraft__workflows",
+    "title": "Workflows",
+    "description": "Formulas, formatting, tables, charts, pivot tables, printing and macros in GridCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/lightcraft/ai-agents": {
+    "key": "apps__lightcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant cull, edit and export photos in LightCraft over MCP.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/lightcraft/getting-started": {
+    "key": "apps__lightcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install LightCraft, import your photos, rate and edit them, and export the results.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/lightcraft/install-update": {
+    "key": "apps__lightcraft__install-update",
+    "title": "Install and update",
+    "description": "Download LightCraft for Windows, macOS, Linux or FreeBSD, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/lightcraft/lightroom": {
+    "key": "apps__lightcraft__lightroom",
+    "title": "Move over from Lightroom",
+    "description": "Import a Lightroom Classic catalog into LightCraft, and what comes across and what doesn't.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/lightcraft/overview": {
+    "key": "apps__lightcraft__overview",
+    "title": "LightCraft",
+    "description": "An open-source photo library and raw developer that keeps your photos on your own computer.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/lightcraft/troubleshooting": {
+    "key": "apps__lightcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common LightCraft problems with raw files, color and missing photos, and find the log for a bug report.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/lightcraft/workflows": {
+    "key": "apps__lightcraft__workflows",
+    "title": "Workflows",
+    "description": "Import, organize, cull, edit, mask, retouch and export photos in LightCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/mailcraft/getting-started": {
+    "key": "apps__mailcraft__getting-started",
+    "title": "Getting started",
+    "description": "Try MailCraft with the sample mailbox and add your first mail account.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/mailcraft/google-app-password": {
+    "key": "apps__mailcraft__google-app-password",
+    "title": "Google app password",
+    "description": "Make a Google app password and use it to add a Gmail or Google Workspace account to MailCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/mailcraft/install-update": {
+    "key": "apps__mailcraft__install-update",
+    "title": "Install and update",
+    "description": "How to install and update MailCraft on Windows, macOS, Linux, FreeBSD and the web.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/mailcraft/overview": {
+    "key": "apps__mailcraft__overview",
+    "title": "MailCraft",
+    "description": "Independent open-source mail, calendar, contacts and tasks program for the Craft ecosystem.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/mailcraft/security": {
+    "key": "apps__mailcraft__security",
+    "title": "Security",
+    "description": "How MailCraft is built, tested and released to ship safe code, and how to report a vulnerability.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/mailcraft/support": {
+    "key": "apps__mailcraft__support",
+    "title": "Getting help and support",
+    "description": "Where to get help with MailCraft, report bugs, download it and contact the team.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/mailcraft/troubleshooting": {
+    "key": "apps__mailcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Common problems with MailCraft and how to solve them.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/mailcraft/workflows": {
+    "key": "apps__mailcraft__workflows",
+    "title": "Workflows",
+    "description": "Search, rules, calendar, importing mail, and automation with the CLI and MCP in MailCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/materialcraft/getting-started": {
+    "key": "apps__materialcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install MaterialCraft, build your first node graph, preview it and export its maps.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/materialcraft/install-update": {
+    "key": "apps__materialcraft__install-update",
+    "title": "Install and update",
+    "description": "Download MaterialCraft for Windows, macOS, Linux or FreeBSD, run it in a browser, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/materialcraft/overview": {
+    "key": "apps__materialcraft__overview",
+    "title": "MaterialCraft",
+    "description": "An open-source, node-based material designer. Build tileable materials in a node graph, preview them in 2D and 3D, and export the texture maps.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/materialcraft/troubleshooting": {
+    "key": "apps__materialcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with MaterialCraft, from a window that won't open to SBS files with missing nodes.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/materialcraft/workflows": {
+    "key": "apps__materialcraft__workflows",
+    "title": "Workflows",
+    "description": "Nodes, wires, functions, FX-Maps, previews and exporting in MaterialCraft, and how to drive it from an AI assistant.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/pdfcraft/ai-agents": {
+    "key": "apps__pdfcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant read, organize, comment on and fill PDFs with PdfCraft, and script PdfCraft from the command line.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/pdfcraft/forms-and-signing": {
+    "key": "apps__pdfcraft__forms-and-signing",
+    "title": "Forms and signing",
+    "description": "Fill in PDF forms, add your signature or initials, make your own forms, and sign documents with a digital ID in PdfCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/pdfcraft/getting-started": {
+    "key": "apps__pdfcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install PdfCraft, open a PDF, add a comment, and save it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/pdfcraft/install-update": {
+    "key": "apps__pdfcraft__install-update",
+    "title": "Install and update",
+    "description": "Download PdfCraft for Windows, macOS, Linux or FreeBSD, use it in a browser, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/pdfcraft/organize-pages": {
+    "key": "apps__pdfcraft__organize-pages",
+    "title": "Organize pages",
+    "description": "Rotate, delete, insert, extract and reorder pages in PdfCraft, combine several files into one PDF, and split one PDF into several.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/pdfcraft/overview": {
+    "key": "apps__pdfcraft__overview",
+    "title": "PdfCraft",
+    "description": "An open-source PDF app for reading, commenting, organizing pages, filling and signing forms, and protecting PDFs, on your own computer.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/pdfcraft/troubleshooting": {
+    "key": "apps__pdfcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with PdfCraft, get back unsaved work, and find its log when something goes wrong.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/pdfcraft/workflows": {
+    "key": "apps__pdfcraft__workflows",
+    "title": "Workflows",
+    "description": "Reading, comments, editing, protecting, redacting, converting, compressing and OCR in PdfCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/photocraft/automation": {
+    "key": "apps__photocraft__automation",
+    "title": "Automation and AI agents",
+    "description": "Use PhotoCraft's command-line tool to convert and edit images in batches, and connect an AI assistant to it over MCP.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/photocraft/file-formats": {
+    "key": "apps__photocraft__file-formats",
+    "title": "File formats",
+    "description": "The file formats PhotoCraft opens, saves and exports, from layered PSD to PNG, JPEG, camera raw and more.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/photocraft/getting-started": {
+    "key": "apps__photocraft__getting-started",
+    "title": "Getting started",
+    "description": "Install PhotoCraft, open an image, make your first edit and save it with its layers or as a PNG or JPEG.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/photocraft/install-update": {
+    "key": "apps__photocraft__install-update",
+    "title": "Install and update",
+    "description": "Download PhotoCraft for Windows, macOS, Linux, FreeBSD or the web, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/photocraft/overview": {
+    "key": "apps__photocraft__overview",
+    "title": "PhotoCraft",
+    "description": "A free, open-source image editor with layers, masks, adjustment layers, type and real PSD files.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/photocraft/troubleshooting": {
+    "key": "apps__photocraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with PhotoCraft, find its log, and report a bug.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/photocraft/workflows": {
+    "key": "apps__photocraft__workflows",
+    "title": "Workflows",
+    "description": "Adjustment layers, selections and masks, text, layer styles, filters, export and shortcuts in PhotoCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/solidcraft/getting-started": {
+    "key": "apps__solidcraft__getting-started",
+    "title": "Getting started",
+    "description": "Get started with parametric 3D CAD modeling in SolidCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/solidcraft/install-update": {
+    "key": "apps__solidcraft__install-update",
+    "title": "Install and update",
+    "description": "How to install and keep SolidCraft up to date on Linux, macOS, and Windows.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/solidcraft/overview": {
+    "key": "apps__solidcraft__overview",
+    "title": "SolidCraft",
+    "description": "Independent parametric 3D CAD application for the Craft ecosystem.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/solidcraft/troubleshooting": {
+    "key": "apps__solidcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Diagnosing and solving common problems in SolidCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/solidcraft/workflows": {
+    "key": "apps__solidcraft__workflows",
+    "title": "Workflows",
+    "description": "Common workflows, assemblies, file formats, and automation in SolidCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/soundcraft/ai-agents": {
+    "key": "apps__soundcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant build, edit, mix and bounce sessions with SoundCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/soundcraft/getting-started": {
+    "key": "apps__soundcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install SoundCraft, play the demo song, make your first session and bounce it to a file.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/soundcraft/install-update": {
+    "key": "apps__soundcraft__install-update",
+    "title": "Install and update",
+    "description": "Download SoundCraft for Windows, macOS, Linux or FreeBSD, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/soundcraft/overview": {
+    "key": "apps__soundcraft__overview",
+    "title": "SoundCraft",
+    "description": "An open-source digital audio workstation for recording, editing, mixing and bouncing audio.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/soundcraft/troubleshooting": {
+    "key": "apps__soundcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with SoundCraft, and find its log when something goes wrong.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/soundcraft/workflows": {
+    "key": "apps__soundcraft__workflows",
+    "title": "Workflows",
+    "description": "Editing, recording, mixing, plugins, automation, MIDI, video and bouncing in SoundCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/stencilcraft/getting-started": {
+    "key": "apps__stencilcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install StencilCraft, open a starter document, apply kerf compensation and export a cut-ready file.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/stencilcraft/install-update": {
+    "key": "apps__stencilcraft__install-update",
+    "title": "Install and update",
+    "description": "Install StencilCraft Developer Builds on Windows, macOS, Linux or FreeBSD, or build from source.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/stencilcraft/overview": {
+    "key": "apps__stencilcraft__overview",
+    "title": "StencilCraft",
+    "description": "An open-source vinyl, stencil and laser cut preparation studio. Design cut-ready vector paths, apply kerf compensation, tile oversized sheets and export to SVG, DXF or G-code.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/stencilcraft/troubleshooting": {
+    "key": "apps__stencilcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems in StencilCraft and check current development limitations.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/stencilcraft/workflows": {
+    "key": "apps__stencilcraft__workflows",
+    "title": "Workflows",
+    "description": "Kerf compensation, sheet tiling, path editing, G-code export, CLI automation and AI assistants in StencilCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/texturecraft/ai-agents": {
+    "key": "apps__texturecraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant create projects, paint, bake and export textures with TextureCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/texturecraft/getting-started": {
+    "key": "apps__texturecraft__getting-started",
+    "title": "Getting started",
+    "description": "Install TextureCraft, start a project from a 3D model, paint it and export the textures.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/texturecraft/install-update": {
+    "key": "apps__texturecraft__install-update",
+    "title": "Install and update",
+    "description": "Download TextureCraft for Windows, macOS, Linux or FreeBSD, run it in a browser, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/texturecraft/overview": {
+    "key": "apps__texturecraft__overview",
+    "title": "TextureCraft",
+    "description": "An open-source 3D texture painting app. Paint materials onto your models in layers, bake mesh maps and export textures for any engine.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/texturecraft/troubleshooting": {
+    "key": "apps__texturecraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with TextureCraft, and find its error log when something goes wrong.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/texturecraft/workflows": {
+    "key": "apps__texturecraft__workflows",
+    "title": "Workflows",
+    "description": "Layers, masks, painting tools, baking, exporting and Rendering mode in TextureCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/add-and-style-type": {
+    "key": "apps__vectorcraft__add-and-style-type",
+    "title": "Add and style type",
+    "description": "Make point type, area type and type on a path, flow text between frames, and set fonts, sizes and alignment.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/add-shadows-glows-and-scribbles": {
+    "key": "apps__vectorcraft__add-shadows-glows-and-scribbles",
+    "title": "Add shadows, glows and scribbles",
+    "description": "Soften edges with Feather and Round Corners, add an inner or outer glow, fill a shape with scribbled lines, and draw an object as an image with the Rasterize effect.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/adjust-artwork-colors": {
+    "key": "apps__vectorcraft__adjust-artwork-colors",
+    "title": "Adjust the colors of artwork",
+    "description": "Shift color channels, change saturation, convert colors to CMYK, grayscale or RGB, invert them, and grade fills across a row of objects with the Edit Colors commands.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/adjust-colors-with-effects": {
+    "key": "apps__vectorcraft__adjust-colors-with-effects",
+    "title": "Adjust colors with effects",
+    "description": "Change brightness, hue, temperature and tone with the Color Adjustments effects, make art gray, inverted, two-tone or halftone with Color Effects, and get the original colors back at any time.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/adjust-image-colors": {
+    "key": "apps__vectorcraft__adjust-image-colors",
+    "title": "Adjust the colors of an image",
+    "description": "Colorize grayscale images with a fill color, adjust images with live Color Adjustments and Color Effects, make the changes permanent, and recolor images with Edit Colors.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/ai-agents": {
+    "key": "apps__vectorcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude or another AI assistant draw, edit and export in VectorCraft through its MCP server.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/align-anchor-points-and-guides": {
+    "key": "apps__vectorcraft__align-anchor-points-and-guides",
+    "title": "Align anchor points and guides",
+    "description": "Line up and space anchor points selected with the Direct Selection tool, make a ruler guide the key that objects line up on, and move and space ruler guides with the Align panel.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/apply-effects-and-appearance": {
+    "key": "apps__vectorcraft__apply-effects-and-appearance",
+    "title": "Apply effects and appearance",
+    "description": "Stack fills, strokes and live effects on one object, change them later in the Appearance panel, and save the look as a graphic style.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/arrange-group-and-align": {
+    "key": "apps__vectorcraft__arrange-group-and-align",
+    "title": "Arrange, group and align",
+    "description": "Change which object sits in front, group, lock and hide objects, select objects that share an attribute, and line objects up with the Align panel and the Object menu.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/automate-vectorcraft": {
+    "key": "apps__vectorcraft__automate-vectorcraft",
+    "title": "Automate VectorCraft",
+    "description": "Find and run any command by name, change keyboard shortcuts, record and replay actions with stops, run an action on a folder of files, check a script before you run it, and run VectorCraft from the command line or an MCP client.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/back-up-and-move-your-settings": {
+    "key": "apps__vectorcraft__back-up-and-move-your-settings",
+    "title": "Back up and move your settings",
+    "description": "Save your preferences, keyboard shortcuts, workspaces and toolbars, move them to another computer, keep them beside a portable copy, and go back to the default settings.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/built-in-plug-ins": {
+    "key": "apps__vectorcraft__built-in-plug-ins",
+    "title": "Use the built-in plug-ins",
+    "description": "Find the plug-ins under Object → Plug-ins, and use Arrange Tools, Artwork Cleanup, Color Effects, Compound Shapes, Document Tools and the 3D Box tool.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/change-paths-with-effects": {
+    "key": "apps__vectorcraft__change-paths-with-effects",
+    "title": "Change paths with effects",
+    "description": "Offset and outline paths, cut strokes into dashes, edit anchors, put a box behind type, combine a group's shapes and add crop marks, all as live effects that keep the original path.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/change-the-look-and-language": {
+    "key": "apps__vectorcraft__change-the-look-and-language",
+    "title": "Change the look and language of VectorCraft",
+    "description": "Set the interface brightness, color scheme, accent color and canvas color, make the interface larger or smaller, choose how document tabs, tool groups and iconic panels look, pick the title bar, and change the interface language, including the Language and Appearance menus on macOS.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/check-image-resolution-and-color": {
+    "key": "apps__vectorcraft__check-image-resolution-and-color",
+    "title": "Check image resolution and color mode",
+    "description": "Check the resolution and color space of placed images before you print or export, find every RGB, CMYK or grayscale image, and fix low resolution or the wrong color mode.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/check-spelling": {
+    "key": "apps__vectorcraft__check-spelling",
+    "title": "Check spelling",
+    "description": "Underline misspelled words in type with Auto Spell Check, fix them from the context menu, and keep your own words in the custom dictionary.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/choose-fonts": {
+    "key": "apps__vectorcraft__choose-fonts",
+    "title": "Choose fonts",
+    "description": "Find and apply a font family and style from the font menu, preview fonts on your type, star favorites, step through fonts with the mouse wheel, and adjust variable fonts.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/clean-up-text": {
+    "key": "apps__vectorcraft__clean-up-text",
+    "title": "Change case and clean up text",
+    "description": "Change type to uppercase, lowercase, title case or sentence case, turn straight quotes, double hyphens and three periods into typographer's punctuation, paste text without its formatting, insert special characters, fill frames with placeholder text and show hidden characters.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/combine-and-cut-shapes": {
+    "key": "apps__vectorcraft__combine-and-cut-shapes",
+    "title": "Combine and cut shapes",
+    "description": "Build new shapes from overlapping ones with the Pathfinder panel and the Shape Builder tool, set their options, and use compound shapes, compound paths and their fill rules, clipping masks and Live Paint.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/command-reference": {
+    "key": "apps__vectorcraft__command-reference",
+    "title": "Command reference",
+    "description": "How VectorCraft names its commands, how to look one up, and what each of the 76 command namespaces covers, with an example from each and the guide that teaches it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/convert-files-from-the-command-line": {
+    "key": "apps__vectorcraft__convert-files-from-the-command-line",
+    "title": "Convert files from the command line",
+    "description": "Convert files with vectorcraft-cli convert, choose the artboards and the resolution, set SVG and legacy .ai options, read the warnings, convert a whole folder, and check or time a file with info and bench.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/copy-and-paste-between-apps": {
+    "key": "apps__vectorcraft__copy-and-paste-between-apps",
+    "title": "Copy and paste between apps",
+    "description": "Choose the right paste command, copy art into other apps, paste art, pictures, text, spreadsheet tables and copied files into VectorCraft, and fix a paste that does nothing on Linux.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/customize-keyboard-shortcuts": {
+    "key": "apps__vectorcraft__customize-keyboard-shortcuts",
+    "title": "Customize keyboard shortcuts",
+    "description": "Give tools, menu commands, panels and plug-in commands your own keyboard shortcuts, resolve conflicts, switch between shortcut sets, save your set to a file, load it on another computer and import a shortcut set saved as a .kys text file.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/customize-the-workspace": {
+    "key": "apps__vectorcraft__customize-the-workspace",
+    "title": "Customize the workspace",
+    "description": "Switch between the built-in workspaces, arrange and save panel layouts, show or hide the bars, edges and on-canvas widgets, build your own toolbars, switch tools for a moment, open more windows on a document, save views, rotate the canvas, present your artwork and step back through the History panel.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/cut-join-and-refine-paths": {
+    "key": "apps__vectorcraft__cut-join-and-refine-paths",
+    "title": "Cut, join and refine paths",
+    "description": "Erase, cut, join and sketch paths with the Eraser, Join, cutting and Shaper tools, then refine anchor points, corners, crossings and dashes with the path plug-ins.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/distort-with-the-free-transform-tool": {
+    "key": "apps__vectorcraft__distort-with-the-free-transform-tool",
+    "title": "Distort with the Free Transform tool",
+    "description": "Scale, rotate, move and shear with the Free Transform tool, and pull the corners of a selection in perspective or freely with its Perspective Distort and Free Distort modes.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/draw-and-edit-paths": {
+    "key": "apps__vectorcraft__draw-and-edit-paths",
+    "title": "Draw and edit paths",
+    "description": "Draw straight and curved paths with the Pen, Curvature and Pencil tools, then reshape them with Direct Selection and the Object → Path commands.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/draw-and-transform-shapes": {
+    "key": "apps__vectorcraft__draw-and-transform-shapes",
+    "title": "Draw and transform shapes",
+    "description": "Draw rectangles, ellipses, polygons, stars, lines, arcs, spirals, grids and flares, round their corners, and move, copy, rotate, scale, reflect, shear and repeat transforms.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/draw-behind-and-inside": {
+    "key": "apps__vectorcraft__draw-behind-and-inside",
+    "title": "Draw behind and inside objects",
+    "description": "Use the Draw Normal, Draw Behind and Draw Inside drawing modes to put new and pasted art behind an object or clip it to a shape or type, then edit or release the clip group.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/draw-in-perspective": {
+    "key": "apps__vectorcraft__draw-in-perspective",
+    "title": "Draw in perspective",
+    "description": "Show a one-, two- or three-point perspective grid, adjust it, draw shapes on its planes, move flat art and type onto a plane, and save grid presets.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/draw-on-the-grid": {
+    "key": "apps__vectorcraft__draw-on-the-grid",
+    "title": "Draw on the grid",
+    "description": "Show the document grid, set its spacing, color and style, snap the art you draw and move to it, see the pixel grid in Pixel Preview, and tell the grid apart from the transparency grid.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/drop-files-into-vectorcraft": {
+    "key": "apps__vectorcraft__drop-files-into-vectorcraft",
+    "title": "Drag files into VectorCraft",
+    "description": "Drop files from your file manager onto the VectorCraft window to open documents, place pictures and text, and add plug-ins, presets, libraries and shortcut sets.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/edit-in-isolation-mode": {
+    "key": "apps__vectorcraft__edit-in-isolation-mode",
+    "title": "Edit in isolation mode",
+    "description": "Isolate a group, a single object, a layer or a sublayer to edit it apart from the rest of the artwork, draw and paste into it, move between levels with the isolation bar, and leave isolation mode.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/expand-objects-into-paths": {
+    "key": "apps__vectorcraft__expand-objects-into-paths",
+    "title": "Expand objects into paths",
+    "description": "Use Object → Expand… to turn live shapes, type, fills and strokes into plain art, use Expand Appearance for art with effects, and find the expand command for each kind of live object.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/export-3d-objects": {
+    "key": "apps__vectorcraft__export-3d-objects",
+    "title": "Export 3D objects as mesh files",
+    "description": "Collect objects that have a 3D effect as 3D assets in the Asset Export panel, choose USDA, USDZ, glTF or OBJ, and export them as mesh files for 3D apps and viewers.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/export-for-screens-and-the-web": {
+    "key": "apps__vectorcraft__export-for-screens-and-the-web",
+    "title": "Export for screens and the web",
+    "description": "Export artboards and collected assets at several sizes and formats in one pass, and write SVG and PNG files with the options you choose.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/file-and-edit-menus": {
+    "key": "apps__vectorcraft__file-and-edit-menus",
+    "title": "File and Edit menus",
+    "description": "Every item of VectorCraft's File and Edit menus, with what it does, its default shortcut on Windows, Linux and macOS, and the guide that covers it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/fill-stroke-and-color": {
+    "key": "apps__vectorcraft__fill-stroke-and-color",
+    "title": "Fill, stroke and color",
+    "description": "Paint fills and strokes, find and save colors, style strokes, build gradients and meshes, and set opacity and blending.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/find-and-replace-fonts": {
+    "key": "apps__vectorcraft__find-and-replace-fonts",
+    "title": "Find and replace fonts",
+    "description": "List the fonts a document uses, select the type set in one font, replace a font in the selection or everywhere, and replace a missing font.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/find-your-place-with-the-navigator": {
+    "key": "apps__vectorcraft__find-your-place-with-the-navigator",
+    "title": "Find your place with the Navigator panel",
+    "description": "Use the Navigator panel's thumbnail and view box to move around a document, zoom from its field, slider and buttons, fit the thumbnail to the artboards, and set the view box color and dashed-line drawing.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/follow-and-cancel-exports": {
+    "key": "apps__vectorcraft__follow-and-cancel-exports",
+    "title": "Follow and cancel long exports",
+    "description": "Watch an export's progress, cancel it, or send it to the status bar and keep working while VectorCraft writes the files in the background, and turn background export off or on.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/getting-started": {
+    "key": "apps__vectorcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install VectorCraft, make your first document, build a gradient background with a faded logo, draw and color a small badge, add type, group it, save it and export it as PNG and SVG.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/glossary": {
+    "key": "apps__vectorcraft__glossary",
+    "title": "Glossary",
+    "description": "Plain definitions of the terms the VectorCraft guides use, from anchor point to workspace, each with a link to the guide that teaches it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/install-and-manage-plug-ins": {
+    "key": "apps__vectorcraft__install-and-manage-plug-ins",
+    "title": "Install and manage plug-ins",
+    "description": "Install plug-ins from .wasm files, approve what they ask for, load a folder of plug-ins, run filters, effects, exporters and importers, remove plug-ins, and start without plug-ins in Safe Mode.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/install-update": {
+    "key": "apps__vectorcraft__install-update",
+    "title": "Install and update",
+    "description": "Download VectorCraft for Windows, macOS, Linux or FreeBSD, use it in a browser, check your version, keep it up to date, start it with options, and find or remove its settings.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/keyboard-shortcuts": {
+    "key": "apps__vectorcraft__keyboard-shortcuts",
+    "title": "Keyboard shortcuts",
+    "description": "Every default keyboard shortcut in VectorCraft, for tools, menus, panels and drawing, and how to change them or find a command by name.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/lay-out-pages-with-guides": {
+    "key": "apps__vectorcraft__lay-out-pages-with-guides",
+    "title": "Lay out pages with guides",
+    "description": "Make margin guides from a rectangle, build column and row guides with Split Into Grid, place guides at exact positions, keep them on a locked layer, change their color and style, and release or clear them.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/make-3d-artwork": {
+    "key": "apps__vectorcraft__make-3d-artwork",
+    "title": "Make 3D artwork",
+    "description": "Give shapes, groups and type depth with the 3D and Materials panel, revolve profiles and type, light the result, use Extrude & Bevel (Classic), and change or remove a 3D effect later.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/make-graphs-and-data-driven-art": {
+    "key": "apps__vectorcraft__make-graphs-and-data-driven-art",
+    "title": "Make graphs and data-driven art",
+    "description": "Draw column, bar, line, area, scatter, pie and radar graphs, edit their data, use your own art for columns and markers, and bind objects to variables to make one design per row of data.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/make-lists-and-fit-type": {
+    "key": "apps__vectorcraft__make-lists-and-fit-type",
+    "title": "Make lists and fit type to its frame",
+    "description": "Turn paragraphs into bulleted or numbered lists, set list levels and indents in the Bullets and Numbering dialog, and size type to its frame with Dynamic Text and Fit Headline.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/make-patterns-blends-and-repeats": {
+    "key": "apps__vectorcraft__make-patterns-blends-and-repeats",
+    "title": "Make patterns, blends and repeats",
+    "description": "Turn artwork into a pattern swatch and edit its tile, repeat art in a circle, a grid or a mirror, weave objects over and under each other, place objects along a path, and blend between shapes.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/manage-artboards": {
+    "key": "apps__vectorcraft__manage-artboards",
+    "title": "Manage artboards",
+    "description": "Copy, paste, rename, lock, delete and turn artboards from the Artboard tool's canvas menu, fade the canvas outside them, and paste art onto several artboards at once.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/manage-color-and-proof": {
+    "key": "apps__vectorcraft__manage-color-and-proof",
+    "title": "Manage color and proof for print",
+    "description": "Choose color settings and profiles, soft-proof colors on screen, check overprints and ink plates, use spot colors, flatten transparency and add trim marks before a print job.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/manage-graphic-styles": {
+    "key": "apps__vectorcraft__manage-graphic-styles",
+    "title": "Manage graphic styles",
+    "description": "Name, rename, redefine, duplicate, merge and delete graphic styles, unlink objects from them, change how the Graphic Styles panel shows them, and use and save graphic style libraries.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/manage-pdf-presets": {
+    "key": "apps__vectorcraft__manage-pdf-presets",
+    "title": "Create and share PDF presets",
+    "description": "Manage your PDF presets in Edit → PDF Presets. Read what each preset changes, make an editable copy of a built-in preset, edit, rename or delete your own presets, save a preset from the Save PDF dialog, and move presets to another computer as .vcpdfpresets files.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/mask-artwork": {
+    "key": "apps__vectorcraft__mask-artwork",
+    "title": "Mask artwork",
+    "description": "Hide parts of your artwork with clipping masks and opacity masks, draw and paste straight into a shape, clip a whole layer, and edit, turn off or release a mask later.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/measure-and-dimension": {
+    "key": "apps__vectorcraft__measure-and-dimension",
+    "title": "Measure and dimension",
+    "description": "Measure distances with the Measure tool, read positions and sizes in the Info panel, add linked length, angle and radius dimensions, inspect paths and anchor points, and list what a document holds.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/object-menu": {
+    "key": "apps__vectorcraft__object-menu",
+    "title": "Object menu",
+    "description": "Every item of VectorCraft's Object menu and its submenus, with what it does, its default shortcut on Windows, Linux and macOS, and the guide that covers it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/open-and-place-dxf-drawings": {
+    "key": "apps__vectorcraft__open-and-place-dxf-drawings",
+    "title": "Open and place DXF drawings",
+    "description": "Open a DXF drawing with its layers, pick model space or a paper layout, bring it in at its real size or fitted to an artboard, place a drawing in a document, and open EMF and WMF metafiles.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/open-and-save-files": {
+    "key": "apps__vectorcraft__open-and-save-files",
+    "title": "Open and save files",
+    "description": "Save documents in the VectorCraft format, pick a format for sharing, save pictures for office documents, add file information, open files from other programs, recover work after a crash and bring files into a document with Place.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/open-pdf-and-ai-pages": {
+    "key": "apps__vectorcraft__open-pdf-and-ai-pages",
+    "title": "Open and place PDF and .ai pages",
+    "description": "Choose which pages of a PDF or .ai file to open, crop each page to one of its page boxes, open a password-protected PDF, place one page in a document, and reopen files that VectorCraft wrote as full documents.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/organize-swatches-and-color-groups": {
+    "key": "apps__vectorcraft__organize-swatches-and-color-groups",
+    "title": "Organize swatches and color groups",
+    "description": "Find swatches in the Swatches panel, gather colors into color groups, edit swatches with Swatch Options, merge, delete, sort and drag swatches, and settle swatch conflicts when you paste art.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/organize-with-layers-and-symbols": {
+    "key": "apps__vectorcraft__organize-with-layers-and-symbols",
+    "title": "Organize with layers and symbols",
+    "description": "Keep artwork in layers and sublayers, find objects, lock and hide them, trace over template layers, reuse art as symbols, share symbol libraries and spray symbols.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/overview": {
+    "key": "apps__vectorcraft__overview",
+    "title": "VectorCraft",
+    "description": "An open-source vector illustration app with a familiar layout, for posters, logos, icons and print work.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/package-a-document": {
+    "key": "apps__vectorcraft__package-a-document",
+    "title": "Package a document with its links and fonts",
+    "description": "Collect a saved document with its linked images and the fonts it uses into one folder, with a report, so another person or a print shop can open it on another computer.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/paint-with-brushes": {
+    "key": "apps__vectorcraft__paint-with-brushes",
+    "title": "Paint with brushes and variable widths",
+    "description": "Apply calligraphic, scatter, art, pattern and bristle brushes to paths, paint with the Paintbrush and Blob Brush, make and save your own brushes, and change a stroke's width with the Width tool.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/paint-with-freeform-gradients": {
+    "key": "apps__vectorcraft__paint-with-freeform-gradients",
+    "title": "Paint with freeform gradients",
+    "description": "Apply a freeform gradient, place color points anywhere in a shape or along smooth lines, color each point, set how far its color spreads, and move or remove points.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/panels": {
+    "key": "apps__vectorcraft__panels",
+    "title": "Panels",
+    "description": "Every panel, library and bar in VectorCraft's Window menu, with what each one does, its default shortcut, the guide that covers it and the commands in its panel menu.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/pick-and-sample-colors": {
+    "key": "apps__vectorcraft__pick-and-sample-colors",
+    "title": "Pick and sample colors",
+    "description": "Choose an exact color in the Color Picker, correct colors that will not print or display as expected, invert, complement and copy colors in the Color panel, sample a color from the screen, and set what the Eyedropper copies.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/place-linked-documents": {
+    "key": "apps__vectorcraft__place-linked-documents",
+    "title": "Place documents and PDF pages",
+    "description": "Place another VectorCraft document, or a page of a PDF or .ai file, as one linked object, pick the page and its crop box, edit the original in its own tab, and update, relink or embed it from the Links panel.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/place-text-from-documents": {
+    "key": "apps__vectorcraft__place-text-from-documents",
+    "title": "Place text from text and word processor files",
+    "description": "Place a plain text, RTF or word processor file as area type, clean up its line breaks and spaces in Text Import Options, see which formatting an RTF, .docx or .doc file keeps, and fit text that runs past its frame.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/place-text-from-files": {
+    "key": "apps__vectorcraft__place-text-from-files",
+    "title": "Place text from other files",
+    "description": "Place a plain text file through the Text Import Options, place Rich Text and Word documents with their formatting, fit the new area type to your layout, and save a document's text as a text file.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/preferences": {
+    "key": "apps__vectorcraft__preferences",
+    "title": "Preferences",
+    "description": "Every setting in VectorCraft's Preferences dialog, page by page, with its default value and its range or choices, and how to search, export, import and reset them.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/prepare-artwork-for-cmyk-print": {
+    "key": "apps__vectorcraft__prepare-artwork-for-cmyk-print",
+    "title": "Prepare artwork for CMYK printing",
+    "description": "Take artwork made in RGB to a CMYK press in order, from the CMYK working space and a gamut check through the switch to CMYK Color, single-object conversion, total ink limits and black overprint.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/present-and-use-screen-modes": {
+    "key": "apps__vectorcraft__present-and-use-screen-modes",
+    "title": "Present artwork and use screen modes",
+    "description": "Switch between Normal Screen Mode, Full Screen Mode with Menu Bar and Full Screen Mode, use the Screen Mode Controls under the tools, and show your artboards one at a time in Presentation Mode.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/print-color-separations": {
+    "key": "apps__vectorcraft__print-color-separations",
+    "title": "Print color separations",
+    "description": "Print one page per ink for a press or for film. Get the inks ready, check each plate on screen, set the Print dialog's Output section and Document Ink Options, use a press profile, and check the separated pages in a PDF before the job goes out.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/print-tiling": {
+    "key": "apps__vectorcraft__print-tiling",
+    "title": "Print a large poster",
+    "description": "Print a poster, sign or sewing pattern across several sheets of paper with VectorCraft's tiled printing.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/print-your-artwork": {
+    "key": "apps__vectorcraft__print-your-artwork",
+    "title": "Print your artwork",
+    "description": "Print artboards at the right size, add printer's marks and bleed, set graphics, color management and advanced options, scale or tile large art, and save, manage and share your print settings as presets.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/rearrange-and-merge-layers": {
+    "key": "apps__vectorcraft__rearrange-and-merge-layers",
+    "title": "Move, copy and merge layers",
+    "description": "Highlight rows in the Layers panel, add layers and sublayers where you want them, drag rows to move or copy them, and merge, collect, release, reverse and flatten layers.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/recolor-artwork": {
+    "key": "apps__vectorcraft__recolor-artwork",
+    "title": "Recolor artwork",
+    "description": "Swap the colors of finished artwork in the Recolor Artwork dialog, try harmony rules on a color wheel, shift every color at once, reduce art to one, two or three inks, and save the result as a color group.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/reshape-with-warp-tools": {
+    "key": "apps__vectorcraft__reshape-with-warp-tools",
+    "title": "Reshape with the warp tools",
+    "description": "Push, twist, pucker and roughen paths with the Warp tool and its six companions, pull points with the Reshape tool, bend art around pins with Puppet Warp, and distort art and type with Envelope Distort.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/right-click-menus": {
+    "key": "apps__vectorcraft__right-click-menus",
+    "title": "Right-click menus",
+    "description": "What the canvas menu holds when you right-click with nothing selected, with objects, paths, anchor points or type selected, over locked objects, in isolation mode, with the Intertwine and Artboard tools, and on the rulers.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/rotate-reflect-scale-and-shear-objects": {
+    "key": "apps__vectorcraft__rotate-reflect-scale-and-shear-objects",
+    "title": "Rotate, reflect, scale and shear objects",
+    "description": "Turn, mirror, resize and slant objects with the Rotate, Reflect, Scale and Shear tools and the Object → Transform dialogs, about a reference point you set and snap.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/rotate-the-view": {
+    "key": "apps__vectorcraft__rotate-the-view",
+    "title": "Rotate the view",
+    "description": "Turn the canvas with the Rotate View tool, the View menu presets or the status bar, line the view up with the selection, reset it, and rotate with a Mac trackpad.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/run-scripts": {
+    "key": "apps__vectorcraft__run-scripts",
+    "title": "Run scripts",
+    "description": "Add JavaScript files to the Scripts menu, run them or any other script file, answer a script's questions, stop a run, and read its output in the Script Console.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/save-and-recall-views": {
+    "key": "apps__vectorcraft__save-and-recall-views",
+    "title": "Save and recall views",
+    "description": "Save the canvas position, zoom and rotation as a named view in the document, return to it from the View menu, and rename or delete saved views.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/save-and-reuse-gradients": {
+    "key": "apps__vectorcraft__save-and-reuse-gradients",
+    "title": "Save and reuse gradients",
+    "description": "Apply ready-made gradient presets, save your own, keep gradients as swatches, and fine-tune stops and midpoints in the Gradient panel.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/save-for-older-versions-and-other-apps": {
+    "key": "apps__vectorcraft__save-for-older-versions-and-other-apps",
+    "title": "Save for older versions and other apps",
+    "description": "Choose the save options for VectorCraft and .ai files, save a VectorCraft file that an older release can open, save a legacy .ai file one artboard at a time, set the EPS options a save uses, and save templates.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/save-pdf-files": {
+    "key": "apps__vectorcraft__save-pdf-files",
+    "title": "Save PDF files for print and sharing",
+    "description": "Save artboards as PDF files with the Save PDF dialog. Choose a preset, a PDF standard and a PDF version, set compression, printer's marks and bleed, color output, fonts and passwords, check the Summary, and save your settings as a preset.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/select-and-move-objects": {
+    "key": "apps__vectorcraft__select-and-move-objects",
+    "title": "Select and move objects",
+    "description": "Select objects with the Selection tool, choose how the marquee selects, and move objects by dragging, with the arrow keys, by an exact distance in the Move dialog, or as evenly spaced copies.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/select-artwork": {
+    "key": "apps__vectorcraft__select-artwork",
+    "title": "Select artwork",
+    "description": "Select objects inside groups, draw a loop around anchor points, pick objects by color with the Magic Wand, and use the Select menu, Global Edit, saved selections and Select by Artboards.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/set-japanese-type": {
+    "key": "apps__vectorcraft__set-japanese-type",
+    "title": "Set Japanese type",
+    "description": "Turn on the East Asian options, keep characters off the ends of lines with kinsoku, space punctuation with mojikumi, hang commas and full stops with burasagari, choose how leading is measured, and align characters of different sizes.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/set-path-direction-and-fill-rule": {
+    "key": "apps__vectorcraft__set-path-direction-and-fill-rule",
+    "title": "Set path direction and fill rule",
+    "description": "Choose how compound paths and self-crossing paths fill, with the Non-Zero Winding and Even-Odd fill rules and the path direction buttons in the Attributes panel.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/set-right-to-left-and-indic-type": {
+    "key": "apps__vectorcraft__set-right-to-left-and-indic-type",
+    "title": "Set right-to-left and Indic type",
+    "description": "Turn on the Indic options, set paragraphs and characters to run right to left, draw digits in Arabic-Indic, Persian or Indic numerals, and justify Arabic lines with kashidas.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/set-type-for-other-languages": {
+    "key": "apps__vectorcraft__set-type-for-other-languages",
+    "title": "Set type in other languages",
+    "description": "Set the language of type for its letter forms and hyphenation, show the East Asian options, build and share composite fonts, and type characters by their codes on Windows.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/set-up-artboards-for-video": {
+    "key": "apps__vectorcraft__set-up-artboards-for-video",
+    "title": "Set up artboards for video",
+    "description": "Start a document from a Film & Video preset, show the center mark, cross hairs and video safe areas on an artboard, measure in video pixels, and export the frame without the marks.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/set-up-documents-and-artboards": {
+    "key": "apps__vectorcraft__set-up-documents-and-artboards",
+    "title": "Set up a document and artboards",
+    "description": "Start a document at the size you need, add and arrange its artboards, set units, bleed and color mode, and move around the canvas.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/share-action-sets": {
+    "key": "apps__vectorcraft__share-action-sets",
+    "title": "Save, load and share action sets",
+    "description": "Use the built-in Default Actions, save an action set to a .vcactions file, load sets from .vcactions and text .aia files, write a set by hand, and play an action's steps from vectorcraft-cli or an MCP client.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/sketch-and-ink-a-drawing": {
+    "key": "apps__vectorcraft__sketch-and-ink-a-drawing",
+    "title": "Sketch and ink a drawing",
+    "description": "Trace a scanned sketch on a template layer, rough in the lines with the Pencil, ink them with the Paintbrush or the Blob Brush and pen pressure, then clean up and simplify the finished paths.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/slice-artwork-for-the-web": {
+    "key": "apps__vectorcraft__slice-artwork-for-the-web",
+    "title": "Slice artwork for the web",
+    "description": "Cut a design into slices with the Slice tools and the Object → Slice commands, give each slice a name, link and alt text, save the slices with an HTML page, and copy CSS and SVG event scripts for web pages.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/snap-with-smart-guides": {
+    "key": "apps__vectorcraft__snap-with-smart-guides",
+    "title": "Snap and align with Smart Guides",
+    "description": "Turn Smart Guides on, line up and space art as you move it, check distances with Alt, draw along construction guides, read transform values, and set what Smart Guides show and how near they snap.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/split-and-join-type": {
+    "key": "apps__vectorcraft__split-and-join-type",
+    "title": "Split and join type objects",
+    "description": "Break type into lines, paragraphs, words or glyphs, split it at the cursor, combine or join pieces of point type, remove breaks, change alignment in place, reset rotated type and replace missing fonts with the Artwork Cleanup commands.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/start-from-a-template": {
+    "key": "apps__vectorcraft__start-from-a-template",
+    "title": "Start documents from a template",
+    "description": "Save a document as a template, start new documents from it, change it later, and choose the folder where templates are kept.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/style-strokes": {
+    "key": "apps__vectorcraft__style-strokes",
+    "title": "Style strokes with dashes, arrowheads and profiles",
+    "description": "Set a stroke's weight, caps, corners and alignment, draw dashed lines, add arrowheads, and shape a stroke with width profiles in the Stroke panel.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/switch-outline-and-preview-modes": {
+    "key": "apps__vectorcraft__switch-outline-and-preview-modes",
+    "title": "Switch between Outline, Preview and Pixel Preview",
+    "description": "Show the artwork as outlines for the whole view or for single layers, show placed images in Outline, preview the pixels with the pixel grid, hide what lies outside the artboards and turn anti-aliasing off on screen.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/tools-reference": {
+    "key": "apps__vectorcraft__tools-reference",
+    "title": "Tools reference",
+    "description": "Every tool in VectorCraft's Tools panel and every plug-in tool, with its key, what it does, what a double-click on its button opens and the guide that covers it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/trace-an-image": {
+    "key": "apps__vectorcraft__trace-an-image",
+    "title": "Trace an image",
+    "description": "Place a raster image in a document and turn it into editable vector paths with Image Trace.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/transform-strokes-corners-and-patterns": {
+    "key": "apps__vectorcraft__transform-strokes-corners-and-patterns",
+    "title": "Transform strokes, corners and patterns",
+    "description": "Choose whether stroke weights, effects, corner radii and pattern tiles change when you scale, rotate or move an object, transform only the pattern, and square a rotated bounding box again.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/trap-colors-between-inks": {
+    "key": "apps__vectorcraft__trap-colors-between-inks",
+    "title": "Trap colors where inks meet",
+    "description": "Add overprinting traps where solid colors meet, so a press that prints its plates slightly out of register leaves no white gap between them, and check the traps before printing.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/troubleshooting": {
+    "key": "apps__vectorcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with VectorCraft, recover unsaved work, reset your settings, and find the version and log for a bug report.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/type-select-and-effect-menus": {
+    "key": "apps__vectorcraft__type-select-and-effect-menus",
+    "title": "Type, Select and Effect menus",
+    "description": "Every item of VectorCraft's Type and Select menus and the layout of its Effect menu, with what each item does, its default shortcut on Windows, Linux and macOS, and the guide that covers it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/use-swatch-libraries": {
+    "key": "apps__vectorcraft__use-swatch-libraries",
+    "title": "Use swatch libraries",
+    "description": "Open the built-in swatch, gradient and pattern libraries, add their swatches and color groups to a document, load library files with Other Library…, save a document's swatches as a library, and bring back the default swatches.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/view-window-and-help-menus": {
+    "key": "apps__vectorcraft__view-window-and-help-menus",
+    "title": "View, Window and Help menus",
+    "description": "Every item of VectorCraft's View and Help menus and the Window menu items that are not panels, with what each item does, its default shortcut on Windows, Linux and macOS, and the guide that covers it.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/warp-and-distort-with-effects": {
+    "key": "apps__vectorcraft__warp-and-distort-with-effects",
+    "title": "Warp and distort with effects",
+    "description": "Bend objects and type with the 15 warp styles, roughen, twist and zigzag outlines, move an object's corners with Free Distort, and make rows and rings of copies with the Transform effect, all as live effects you can change later.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/work-in-several-windows": {
+    "key": "apps__vectorcraft__work-in-several-windows",
+    "title": "Work in several windows",
+    "description": "Switch between open documents, open a second view of a document with its own zoom and mode, tile or cascade documents and views, float a document in its own window and dock it again, and open new documents in floating windows.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/work-on-a-touch-screen": {
+    "key": "apps__vectorcraft__work-on-a-touch-screen",
+    "title": "Work on a touch screen",
+    "description": "Use VectorCraft on a touch screen or tablet. Switch to the Touch workspace or let VectorCraft switch for you, zoom and pan with your fingers, undo and redo with a tap, draw with a pen, and turn the gestures off.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/work-with-placed-images": {
+    "key": "apps__vectorcraft__work-with-placed-images",
+    "title": "Work with placed images",
+    "description": "Track linked and embedded images in the Links panel, relink, update and embed them, fix missing links, crop or mask images and turn art into pixels, tiles or halftone dots.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/work-with-styles-and-long-text": {
+    "key": "apps__vectorcraft__work-with-styles-and-long-text",
+    "title": "Work with styles and long text",
+    "description": "Save formatting as paragraph and character styles and edit their options, set OpenType features, glyphs and tab stops, wrap text around objects, find and replace words, set vertical type, and fine-tune hyphenation and justification.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows": {
+    "key": "apps__vectorcraft__workflows",
+    "title": "Workflows",
+    "description": "Step-by-step guides to drawing, selecting, coloring, type, effects, layers, perspective, tracing, exporting, printing and automating in VectorCraft, with the tools, undo history and shortcuts.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/automate": {
+    "key": "apps__vectorcraft__workflows__automate",
+    "title": "Automate",
+    "description": "Run commands by name, record actions, run scripts and drive VectorCraft from the command line or an MCP client.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/color": {
+    "key": "apps__vectorcraft__workflows__color",
+    "title": "Color and paint",
+    "description": "Paint fills and strokes with colors, swatches and gradients, and apply brushes to paths.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/customize": {
+    "key": "apps__vectorcraft__workflows__customize",
+    "title": "Customize and extend",
+    "description": "Set up workspaces, panels and toolbars, and add features with plug-ins.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/documents": {
+    "key": "apps__vectorcraft__workflows__documents",
+    "title": "Documents and artboards",
+    "description": "Start a document at the size you need, then add and manage its artboards, rulers, grids and guides.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/draw": {
+    "key": "apps__vectorcraft__workflows__draw",
+    "title": "Draw and edit",
+    "description": "Draw and reshape paths with the pen, pencil and warp tools, and use the perspective grid and dimensions as drawing aids.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/effects": {
+    "key": "apps__vectorcraft__workflows__effects",
+    "title": "Effects and appearance",
+    "description": "Stack effects and appearance attributes, add 3D, patterns and blends, and work with transparency, masks and graphic styles.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/export": {
+    "key": "apps__vectorcraft__workflows__export",
+    "title": "Export",
+    "description": "Export artboards, assets and slices for screens and the web.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/files": {
+    "key": "apps__vectorcraft__workflows__files",
+    "title": "Files and formats",
+    "description": "Open and save documents, choose a file format, and copy art between VectorCraft and other apps.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/images": {
+    "key": "apps__vectorcraft__workflows__images",
+    "title": "Images and data",
+    "description": "Place, trace and crop raster images, and turn data into graphs and data-driven designs.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/organize": {
+    "key": "apps__vectorcraft__workflows__organize",
+    "title": "Organize",
+    "description": "Arrange, group and align objects, combine shapes, and keep artwork in layers and symbols.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/print": {
+    "key": "apps__vectorcraft__workflows__print",
+    "title": "Print and color management",
+    "description": "Print your artwork, choose color settings and proof colors before a print job.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/reference": {
+    "key": "apps__vectorcraft__workflows__reference",
+    "title": "Reference",
+    "description": "Look up keyboard shortcuts, panels and preferences, and find fixes for common problems.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/select": {
+    "key": "apps__vectorcraft__workflows__select",
+    "title": "Select and transform",
+    "description": "Select the objects, paths and points you want to change, then move, rotate, scale, reflect and shear them.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/type": {
+    "key": "apps__vectorcraft__workflows__type",
+    "title": "Type",
+    "description": "Add and style type, lay out long text, set type in other languages and check its spelling.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/workflows/view": {
+    "key": "apps__vectorcraft__workflows__view",
+    "title": "View and navigate",
+    "description": "Zoom, scroll and rotate the view, and choose how VectorCraft shows your documents and windows.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/write-a-script": {
+    "key": "apps__vectorcraft__write-a-script",
+    "title": "Write a script",
+    "description": "Write a JavaScript file that runs VectorCraft's commands, reads the active document, writes to the Script Console, asks questions, reads files beside it and keeps values between runs, then run it with or without a window.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/write-command-steps": {
+    "key": "apps__vectorcraft__write-command-steps",
+    "title": "Write command steps for vectorcraft-cli",
+    "description": "Build artwork from a file of command steps with vectorcraft-cli run, find command ids and their parameters, use earlier results with $N references, open, save and export inside the steps, find the step that failed, and make files that come out the same every time.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/vectorcraft/zoom-and-pan-the-canvas": {
+    "key": "apps__vectorcraft__zoom-and-pan-the-canvas",
+    "title": "Zoom and pan the canvas",
+    "description": "Zoom with the Zoom tool, the View menu, the keyboard, the mouse wheel, a trackpad or a touch screen, move around with the Hand tool, Space and the scroll bars, and use the zoom list and artboard navigator in the status bar.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/ai-agents": {
+    "key": "apps__wordcraft__ai-agents",
+    "title": "AI agents",
+    "description": "Let Claude, Codex, Cursor or another AI assistant write and edit documents with WordCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/getting-started": {
+    "key": "apps__wordcraft__getting-started",
+    "title": "Getting started",
+    "description": "Install WordCraft, write your first document and save it as .docx or PDF.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/install-update": {
+    "key": "apps__wordcraft__install-update",
+    "title": "Install and update",
+    "description": "Download WordCraft for Windows, macOS, Linux or FreeBSD, and keep it up to date.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/languages": {
+    "key": "apps__wordcraft__languages",
+    "title": "Languages and spelling",
+    "description": "Check spelling and hyphenate text in languages other than English, and change WordCraft's interface language.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/overview": {
+    "key": "apps__wordcraft__overview",
+    "title": "WordCraft",
+    "description": "A fast, open-source word processor with a familiar workflow that reads and writes .docx.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/recovery": {
+    "key": "apps__wordcraft__recovery",
+    "title": "Document recovery",
+    "description": "How WordCraft keeps copies of unsaved work, and how to get them back after a crash.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/troubleshooting": {
+    "key": "apps__wordcraft__troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix common problems with WordCraft, and find its log when something goes wrong.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/workflows": {
+    "key": "apps__wordcraft__workflows",
+    "title": "Workflows",
+    "description": "Styles, tables, page layout, references, review, mail merge and more in WordCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "apps/wordcraft/zotero": {
+    "key": "apps__wordcraft__zotero",
+    "title": "Zotero",
+    "description": "Add citations and a bibliography from your Zotero library in WordCraft.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "contact": {
+    "key": "contact",
+    "title": "Contact and contribute",
+    "description": "How to reach ArtCraft or contribute to the wiki and the Craft Apps.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "contribute": {
+    "key": "contribute",
+    "title": "Contribute to the Craft Apps",
+    "description": "Set up a project folder and use a coding assistant to get started on your first Craft Apps pull request.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "edit": {
+    "key": "edit",
+    "title": "Edit Craft Wiki",
+    "description": "Edit Craft Wiki guides with Discord or GitHub. Find the sign-in and review steps for your access level.",
+    "isHome": false,
+    "isEdit": true
+  },
+  "privacy": {
+    "key": "privacy",
+    "title": "Privacy policy",
+    "description": "What information Craft Wiki collects and how it is used.",
+    "isHome": false,
+    "isEdit": false
+  },
+  "terms": {
+    "key": "terms",
+    "title": "Terms of use",
+    "description": "The terms for using and contributing to Craft Wiki.",
+    "isHome": false,
+    "isEdit": false
+  }
+}

@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Full 293-route static clone of `https://craft.wiki/*` mounted under `/wiki` (`/wiki`, `/wiki/edit`, and 291 `/wiki/[...slug]` routes across all 22 Craft App & AI guide sections, plus `/wiki/about`, `/wiki/contact`, `/wiki/contribute`, `/wiki/privacy`, `/wiki/terms`) with 819 local images, SVG icons, and variable font files in `public/sites/craft-wiki/`.
+- Scoped Craft Wiki shell & components (`WikiHtmlScope`, `WikiLayout`, `WikiHeader`, `WikiSidebar`, `WikiToc`, `WikiBody`, `WikiFooter`, `craft-wiki.css`) featuring live `#wiki-app-search` filtering, auto-expanding guide trees, dark/light `wiki-theme` toggle, Expressive Code copy buttons, scroll-spy "On this page" TOC, and mobile sidebar/TOC drawers.
+- `ArtcraftShell` route-isolation wrapper so `/wiki/*` renders Craft Wiki's native Starlight chrome without ArtCraft's navbar, footer, Lenis, or `ScrollRuler`.
+- Complete static/SSG clone of `https://getartcraft.com/*` across 49 Next.js App Router paths (`/`, `/apps`, 17 `/apps/[slug]` pages, `/studio`, `/pricing`, `/download`, `/linux`, `/faq`, `/tutorials`, `/news`, `/press-kit`, `/support`, `/beta`, `/seedance-2`, `/seedance2-5`, `/minimax-h3`, `/creators/jboogxcreative`) with 165 local media assets in `public/`.
+- Interactive Three.js WebGL2 spiral galaxy hero (`HeroGalaxyCanvas`), GSAP + Lenis scroll choreography (`LenisChoreoProvider`), right-edge `ScrollRuler` with rolling percentage readout and floating Section Wheel, and light/dark theme switcher.
+- Strict software-house engineering documentation governance in `AGENTS.md` backed by `docs/ENGINEERING_NOTES.md`, `docs/BUGS.md`, and `docs/RELEASE_NOTES.md`.
+
+### Changed
+- Connected `"Wiki"` navigation links in `SiteNav` (desktop & mobile) and `SiteFooter`, plus all 17 `"Documentation"` links in `src/data/apps.ts` and `src/app/apps/[slug]/page.tsx`, to internal `/wiki` routes.
+- Configured `npm run dev` and `npm run start` default port to `3303` (`http://localhost:3303`) in `package.json`.
+
+### Fixed
+- Fixed Craft Wiki hero 2-column grid layout caused by CSS `body{` substring matching `.wiki-hero-body{` (`BUG-2026-010`) and fixed `"On this page"` TOC off-screen centering via `.content-panel > .sl-container` scoping (`BUG-2026-011`).
+- Rebuilt hero WebGL2 spiral galaxy hover/scroll physics (`HeroGalaxyCanvas`) to brake smoothly in place on mouseover without teleporting, plus vertex cursor-warp, chromatic flare trail, radial click ripples, local click punches, spiral guide-line comet pulses, and app card click navigation (`BUG-2026-007`).
+- Rebuilt `Wordmark` intro animation with the exact `A`-blade glide and dynamic `clipPath` wipe reveal, and connected `heroWordmark` to `ScrollRuler` so the hero `ARTCRAFT` letters fly along staggered Bézier arcs to the top-right sub-menu on scroll down (`BUG-2026-009`).
+- Rebuilt `ScrollRuler` with velocity-reactive tick wave, load cascade, and per-letter Bézier-arc Section Wheel (`queue -> -90deg rail rider -> top-right stack`), and aligned `LenisChoreoProvider` to `lerp: 0.1` (`BUG-2026-008`).
+- Resolved mobile `ARTCRAFT` wordmark horizontal clipping at `390px`–`486px` viewports (`BUG-2026-001`).
+- Resolved React 19 `react-hooks/set-state-in-effect` lint violations in `LauncherDownloadButton` and `SiteNav` (`BUG-2026-002`).
+- Improved Section Wheel radial backdrop contrast in `ScrollRuler` (`BUG-2026-003`).
 ## [0.6.2] - 2026-11-25
 
 ### Security
